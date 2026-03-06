@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<samplemap ID="ChokeGroup5" RRGroupAmount="1.0" MicPositions=";" CrossfadeGamma="1.0"
+           SaveMode="0">
+  <sample Root="75" LoKey="75" HiKey="75" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord D#4 Sustain 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="10.09172821044922"
+          SampleEnd="248518" MonolithOffset="0" MonolithLength="249856"
+          SampleRate="48000.0"/>
+  <sample Root="76" LoKey="76" HiKey="76" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Low Velocity\Stephen Saunders Clavichord E4 Sustain 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="58.0438117980957"
+          LoopXFade="0" LoopStart="1892" SampleStart="1892" SampleEnd="242592"
+          MonolithOffset="249856" MonolithLength="245760" SampleRate="48000.0"/>
+  <sample Root="75" LoKey="75" HiKey="75" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Low Velocity\Stephen Saunders Clavichord D#4 Sustain 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="33.59084320068359"
+          LoopXFade="0" LoopStart="1897" SampleStart="1897" SampleEnd="291840"
+          MonolithOffset="495616" MonolithLength="294912" SampleRate="48000.0"/>
+  <sample Root="76" LoKey="76" HiKey="76" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord E4 Sustain 3.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="10.31863689422607"
+          LoopXFade="0" LoopStart="798" SampleStart="798" SampleEnd="307200"
+          MonolithOffset="790528" MonolithLength="307200" SampleRate="48000.0"/>
+</samplemap>

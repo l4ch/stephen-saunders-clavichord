@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<samplemap ID="ReleaseSamples" RRGroupAmount="1.0" MicPositions=";" CrossfadeGamma="1.0"
+           SaveMode="0">
+  <sample Root="81" LoKey="81" HiKey="81" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord A4 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="192.5980529785156"
+          LoopXFade="0" LoopStart="11526" SampleStart="11526" SampleEnd="53480"
+          MonolithOffset="0" MonolithLength="57344" SampleRate="48000.0"/>
+  <sample Root="82" LoKey="82" HiKey="82" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord A#4 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="236.9864044189453"
+          LoopXFade="0" LoopStart="16532" SampleStart="16532" SampleEnd="53350"
+          MonolithOffset="57344" MonolithLength="57344" SampleRate="48000.0"/>
+  <sample Root="97" LoKey="97" HiKey="97" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord C#6 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="94.26779174804688"
+          LoopXFade="0" LoopStart="2484" SampleStart="2484" SampleEnd="100320"
+          MonolithOffset="114688" MonolithLength="102400" SampleRate="48000.0"/>
+  <sample Root="94" LoKey="94" HiKey="94" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord A#5 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="727.3569946289062"
+          LoopXFade="0" LoopStart="9751" SampleStart="9625" SampleEnd="96000"
+          MonolithOffset="217088" MonolithLength="98304" SampleRate="48000.0"/>
+  <sample Root="48" LoKey="48" HiKey="48" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord C2 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="35.39407348632812"
+          SampleEnd="27646" MonolithOffset="315392" MonolithLength="28672"
+          SampleRate="48000.0"/>
+  <sample Root="84" LoKey="84" HiKey="84" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord C5 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="99.69702911376953"
+          LoopXFade="0" LoopStart="1323" SampleStart="1323" SampleEnd="70111"
+          MonolithOffset="344064" MonolithLength="73728" SampleRate="48000.0"/>
+  <sample Root="100" LoKey="100" HiKey="100" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord E6 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="6.02951717376709"
+          LoopXFade="0" LoopStart="8048" SampleStart="7972" SampleEnd="114389"
+          MonolithOffset="417792" MonolithLength="114688" SampleRate="48000.0"/>
+  <sample Root="60" LoKey="60" HiKey="60" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord C3 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="91.63571166992188"
+          LoopXFade="0" LoopStart="3825" SampleStart="3825" SampleEnd="69700"
+          MonolithOffset="532480" MonolithLength="73728" SampleRate="48000.0"/>
+  <sample Root="67" LoKey="67" HiKey="67" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord G3 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="73.46827697753906"
+          LoopXFade="0" LoopStart="8243" SampleStart="8243" SampleEnd="42477"
+          MonolithOffset="606208" MonolithLength="45056" SampleRate="48000.0"/>
+  <sample Root="90" LoKey="90" HiKey="90" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord F#5 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="108.5763397216797"
+          LoopXFade="0" LoopStart="7227" SampleStart="7227" SampleEnd="60000"
+          MonolithOffset="651264" MonolithLength="61440" SampleRate="48000.0"/>
+  <sample Root="79" LoKey="79" HiKey="79" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord G4 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="174.6862487792969"
+          LoopXFade="0" LoopStart="21295" SampleStart="16343" LoopEnd="22014"
+          SampleEnd="113575" MonolithOffset="712704" MonolithLength="114688"
+          SampleRate="48000.0"/>
+  <sample Root="50" LoKey="50" HiKey="50" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord D2 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="9.268555641174316"
+          LoopXFade="0" LoopStart="6405" SampleStart="6405" SampleEnd="40800"
+          MonolithOffset="827392" MonolithLength="40960" SampleRate="48000.0"/>
+  <sample Root="99" LoKey="99" HiKey="99" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord D#6 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="146.8516693115234"
+          LoopXFade="0" LoopStart="26651" SampleStart="26651" SampleEnd="147253"
+          MonolithOffset="868352" MonolithLength="147456" SampleRate="48000.0"/>
+  <sample Root="86" LoKey="86" HiKey="86" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord D5 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="180.4583892822266"
+          LoopXFade="0" LoopStart="11953" SampleStart="11953" SampleEnd="60000"
+          MonolithOffset="1015808" MonolithLength="61440" SampleRate="48000.0"/>
+  <sample Root="62" LoKey="62" HiKey="62" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord D3 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="56.21035003662109"
+          LoopXFade="0" LoopStart="7198" SampleStart="7198" SampleEnd="76800"
+          MonolithOffset="1077248" MonolithLength="77824" SampleRate="48000.0"/>
+  <sample Root="91" LoKey="91" HiKey="91" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord G5 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="266.966064453125"
+          LoopXFade="0" LoopStart="15476" SampleStart="15476" SampleEnd="84299"
+          MonolithOffset="1155072" MonolithLength="86016" SampleRate="48000.0"/>
+  <sample Root="66" LoKey="66" HiKey="66" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord F#3 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="170.5695037841797"
+          LoopXFade="0" LoopStart="4042" SampleStart="4042" SampleEnd="98524"
+          MonolithOffset="1241088" MonolithLength="102400" SampleRate="48000.0"/>
+  <sample Root="55" LoKey="55" HiKey="55" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord G2 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="290.5246276855469"
+          LoopXFade="0" LoopStart="10095" SampleStart="10095" SampleEnd="48000"
+          MonolithOffset="1343488" MonolithLength="49152" SampleRate="48000.0"/>
+  <sample Root="78" LoKey="78" HiKey="78" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord F#4 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="68.15684509277344"
+          LoopXFade="0" LoopStart="1776" SampleStart="1776" SampleEnd="65002"
+          MonolithOffset="1392640" MonolithLength="65536" SampleRate="48000.0"/>
+  <sample Root="61" LoKey="61" HiKey="61" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord C#3 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="120.1393203735352"
+          LoopXFade="0" LoopStart="10404" SampleStart="10404" SampleEnd="68022"
+          MonolithOffset="1458176" MonolithLength="69632" SampleRate="48000.0"/>
+  <sample Root="56" LoKey="56" HiKey="56" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord G#2 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="340.4329223632812"
+          LoopXFade="0" LoopStart="13172" SampleStart="13172" SampleEnd="72000"
+          MonolithOffset="1527808" MonolithLength="73728" SampleRate="48000.0"/>
+  <sample Root="80" LoKey="80" HiKey="80" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord G#4 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="129.5357818603516"
+          LoopXFade="0" LoopStart="7967" SampleStart="7967" SampleEnd="60000"
+          MonolithOffset="1601536" MonolithLength="61440" SampleRate="48000.0"/>
+  <sample Root="76" LoKey="76" HiKey="76" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord E4 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="124.9327239990234"
+          LoopXFade="0" LoopStart="9667" SampleStart="9667" SampleEnd="86893"
+          MonolithOffset="1662976" MonolithLength="90112" SampleRate="48000.0"/>
+  <sample Root="64" LoKey="64" HiKey="64" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord E3 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="191.2456512451172"
+          LoopXFade="0" LoopStart="13636" SampleStart="13636" SampleEnd="48485"
+          MonolithOffset="1753088" MonolithLength="49152" SampleRate="48000.0"/>
+  <sample Root="53" LoKey="53" HiKey="53" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord F2 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="257.5879211425781"
+          LoopXFade="0" LoopStart="10823" SampleStart="9262" SampleEnd="60000"
+          MonolithOffset="1802240" MonolithLength="61440" SampleRate="48000.0"/>
+  <sample Root="65" LoKey="65" HiKey="65" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord F3 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="256.2111206054688"
+          LoopXFade="0" LoopStart="9090" SampleStart="9090" SampleEnd="72000"
+          MonolithOffset="1863680" MonolithLength="73728" SampleRate="48000.0"/>
+  <sample Root="77" LoKey="77" HiKey="77" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord F4 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="142.1051330566406"
+          LoopXFade="0" LoopStart="4655" SampleStart="4655" SampleEnd="97920"
+          MonolithOffset="1937408" MonolithLength="98304" SampleRate="48000.0"/>
+  <sample Root="52" LoKey="52" HiKey="52" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord E2 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="570.3820190429688"
+          LoopXFade="0" LoopStart="15626" SampleStart="15626" SampleEnd="60000"
+          MonolithOffset="2035712" MonolithLength="61440" SampleRate="48000.0"/>
+  <sample Root="51" LoKey="51" HiKey="51" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord D#2 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="441.0182495117188"
+          LoopXFade="0" LoopStart="16682" SampleStart="16682" SampleEnd="84000"
+          MonolithOffset="2097152" MonolithLength="86016" SampleRate="48000.0"/>
+  <sample Root="87" LoKey="87" HiKey="87" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord D#5 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="374.4078674316406"
+          LoopXFade="0" LoopStart="15764" SampleStart="15764" SampleEnd="55284"
+          MonolithOffset="2183168" MonolithLength="57344" SampleRate="48000.0"/>
+  <sample Root="93" LoKey="93" HiKey="93" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord A5 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="132.3395690917969"
+          SampleEnd="133174" MonolithOffset="2240512" MonolithLength="135168"
+          SampleRate="48000.0"/>
+  <sample Root="57" LoKey="57" HiKey="57" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord A2 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="359.6710510253906"
+          LoopXFade="0" LoopStart="24870" SampleStart="24870" SampleEnd="128640"
+          MonolithOffset="2375680" MonolithLength="131072" SampleRate="48000.0"/>
+  <sample Root="83" LoKey="83" HiKey="83" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord B4 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="141.6851043701172"
+          LoopXFade="0" LoopStart="6570" SampleStart="6570" SampleEnd="91691"
+          MonolithOffset="2506752" MonolithLength="94208" SampleRate="48000.0"/>
+  <sample Root="71" LoKey="71" HiKey="71" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord B3 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="94.59626770019531"
+          LoopXFade="0" LoopStart="30427" SampleStart="9787" SampleEnd="84000"
+          MonolithOffset="2600960" MonolithLength="86016" SampleRate="48000.0"/>
+  <sample Root="63" LoKey="63" HiKey="63" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord D#3 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="290.484375" LoopXFade="0"
+          LoopStart="11881" SampleStart="9190" SampleEnd="54255" MonolithOffset="2686976"
+          MonolithLength="57344" SampleRate="48000.0"/>
+  <sample Root="59" LoKey="59" HiKey="59" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord B2 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="154.9801025390625"
+          LoopXFade="0" LoopStart="15492" SampleStart="15492" SampleEnd="64309"
+          MonolithOffset="2744320" MonolithLength="65536" SampleRate="48000.0"/>
+  <sample Root="95" LoKey="95" HiKey="95" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord B5 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="315.5272827148438"
+          LoopXFade="0" LoopStart="63358" SampleStart="63358" SampleEnd="120000"
+          MonolithOffset="2809856" MonolithLength="122880" SampleRate="48000.0"/>
+  <sample Root="69" LoKey="69" HiKey="69" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord A3 Release 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="95.49002838134766"
+          LoopXFade="0" LoopStart="5743" SampleStart="5743" SampleEnd="48000"
+          MonolithOffset="2932736" MonolithLength="49152" SampleRate="48000.0"/>
+  <sample Root="101" LoKey="101" HiKey="101" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord F6 Release 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="100.3542022705078"
+          LoopXFade="0" LoopStart="5930" SampleStart="5694" SampleEnd="159799"
+          MonolithOffset="2981888" MonolithLength="163840" SampleRate="48000.0"/>
+  <sample Root="72" LoKey="72" HiKey="72" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord C4 Release 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="59.54308319091797"
+          LoopXFade="0" LoopStart="6905" SampleStart="6905" SampleEnd="82173"
+          MonolithOffset="3145728" MonolithLength="86016" SampleRate="48000.0"/>
+  <sample Root="54" LoKey="54" HiKey="54" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord F#2 Release 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="207.1619262695312"
+          LoopXFade="0" LoopStart="21218" SampleStart="21218" SampleEnd="60000"
+          MonolithOffset="3231744" MonolithLength="61440" SampleRate="48000.0"/>
+  <sample Root="74" LoKey="74" HiKey="74" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord D4 Release 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="117.1167984008789"
+          LoopXFade="0" LoopStart="15444" SampleStart="15444" SampleEnd="77014"
+          MonolithOffset="3293184" MonolithLength="77824" SampleRate="48000.0"/>
+  <sample Root="73" LoKey="73" HiKey="73" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord C#4 Release 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="88.61548614501953"
+          LoopXFade="0" LoopStart="12322" SampleStart="12322" SampleEnd="39757"
+          MonolithOffset="3371008" MonolithLength="40960" SampleRate="48000.0"/>
+  <sample Root="92" LoKey="92" HiKey="92" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord G#5 Release 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="112.00341796875"
+          LoopXFade="0" LoopStart="919" SampleStart="919" SampleEnd="88320"
+          MonolithOffset="3411968" MonolithLength="90112" SampleRate="48000.0"/>
+  <sample Root="49" LoKey="49" HiKey="49" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord C#2 Release 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="354.0094604492188"
+          LoopXFade="0" LoopStart="14058" SampleStart="14058" SampleEnd="144000"
+          MonolithOffset="3502080" MonolithLength="147456" SampleRate="48000.0"/>
+  <sample Root="85" LoKey="85" HiKey="85" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord C#5 Release 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="42.19303512573242"
+          LoopXFade="0" LoopStart="9343" SampleStart="9343" SampleEnd="52169"
+          MonolithOffset="3649536" MonolithLength="53248" SampleRate="48000.0"/>
+  <sample Root="68" LoKey="68" HiKey="68" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord G#3 Release 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="492.5782775878906"
+          LoopXFade="0" LoopStart="27525" SampleStart="27525" SampleEnd="103296"
+          MonolithOffset="3702784" MonolithLength="106496" SampleRate="48000.0"/>
+  <sample Root="96" LoKey="96" HiKey="96" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord C6 Release 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="229.7115936279297"
+          LoopXFade="0" LoopStart="50206" SampleStart="50206" SampleEnd="90091"
+          MonolithOffset="3809280" MonolithLength="90112" SampleRate="48000.0"/>
+  <sample Root="89" LoKey="89" HiKey="89" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord F5 Release 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="149.2528686523438"
+          LoopXFade="0" LoopStart="5954" SampleStart="5954" SampleEnd="105121"
+          MonolithOffset="3899392" MonolithLength="106496" SampleRate="48000.0"/>
+  <sample Root="88" LoKey="88" HiKey="88" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord E5 Release 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="232.596923828125"
+          LoopXFade="0" LoopStart="33606" SampleStart="32039" SampleEnd="68922"
+          MonolithOffset="4005888" MonolithLength="69632" SampleRate="48000.0"/>
+  <sample Root="98" LoKey="98" HiKey="98" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord D6 Release 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="352.9073486328125"
+          LoopXFade="0" LoopStart="7055" SampleStart="7055" SampleEnd="80633"
+          MonolithOffset="4075520" MonolithLength="81920" SampleRate="48000.0"/>
+  <sample Root="75" LoKey="75" HiKey="75" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord D#4 Release 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="81.06110382080078"
+          LoopXFade="0" LoopStart="10406" SampleStart="10406" SampleEnd="36000"
+          MonolithOffset="4157440" MonolithLength="36864" SampleRate="48000.0"/>
+  <sample Root="70" LoKey="70" HiKey="70" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord A#3 Release 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="66.99363708496094"
+          LoopXFade="0" LoopStart="1596" SampleStart="1596" SampleEnd="72000"
+          MonolithOffset="4194304" MonolithLength="73728" SampleRate="48000.0"/>
+  <sample Root="58" LoKey="58" HiKey="58" LoVel="0" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Release Samples\Stephen Saunders Clavichord A#2 Release 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="143.3190612792969"
+          LoopXFade="0" LoopStart="9392" SampleStart="9392" SampleEnd="50087"
+          MonolithOffset="4268032" MonolithLength="53248" SampleRate="48000.0"/>
+</samplemap>

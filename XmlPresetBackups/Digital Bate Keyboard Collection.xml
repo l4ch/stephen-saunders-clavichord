@@ -1,0 +1,1276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Processor Type="SynthChain" ID="Digital Bate Keyboard Collection" Bypassed="0"
+           Gain="1.0" Balance="0.0" VoiceLimit="64.0" KillFadeTime="20.0"
+           IconColour="0" packageName="" BuildVersion="650">
+  <ChildProcessors>
+    <Processor Type="MidiProcessorChain" ID="Midi Processor" Bypassed="0">
+      <ChildProcessors>
+        <Processor Type="MidiPlayer" ID="MIDI Player1" Bypassed="1" CurrentSequence="1.0"
+                   CurrentTrack="1.0" LoopEnabled="1.0" PlaybackSpeed="1.0">
+          <ChildProcessors/>
+          <MidiFiles>
+            <MidiFile ID="" Data="6775.nT6K8ClPuz1z.n8SYDzUPqnYpR..ewCfc0LHWMb.eKufqJtBufkO3+RlrJnT9H0fHGAQSfaTzYDvwrfz7JKFDE3lWBNISVT9y2xudLjaR2UoSKhAAE..C2H9AQYqPW08ndczX3vGpOvBDX+.YtqAs2ahGPRJAhI5woI2cMntIzdOaYDzycfvZp+IKLCD88h1.86cQqgcNIkftomGDQrMjqCkvsKd6nQoDeQbnraDdVZdtQ3Xgb6l2LfjPxcSbmkL79InM6uSJw4BJ2rktaBobBeRNOXEU6bDlgj9laVjXpcRYuIL2NI8DTfGkGnIlzbzTR6lxvdHjRaOkl0ZqLaGB+0ZYHs8LzajblOIMuHm5aZ6BQkGlJvNKl19IcFKmB+yrqzfvZGgeirOXxHCseJqQ4j9maVDAqtKDTaQfRSAk1QIhcMUPscTMp0NPLBNz7NbToepsMSjR6qxWTI01WosPSZ2SA2XeNxJMIVogsJmY8Z9Ewnp+psEvJGz7OPrB6p7WowwBKPKfrxClVXZoczrErRKCKsqQd0JCP7cr4fTP0ztflcTvJjn0MYC72fC7OaRpFEUvmlsY8h+aj3xCreP7dXCDJocx.BRpEVRyTIcCcYPwLAUCB5EXzlns9MPX4cWYPX0Ca9CYuHRZnHX0QA6gjvh6o3LPX0gkFJCiETXsoBKtLSbE5rBcIMTlKnbWEuY8dPwRb44ttepHQE+TNJHmvUHaZ2FjcbPsrBA6IwE9t5rPSKs1dPR3Y8U7WdAtzVTPpqW+CphT8QAQgETLqu6aBWcbjHMqBKoftKMGbOTwwPZgQEWP6dqPVnf94pXbwOFR9pj94oXrgRZnm1YAiqy0OTZs.iDoYq+he7DULd5mO1iwEWWbWXrDpehPEiLqGi+OVTCc0NNqu7OShKLt5mNren7dHyqRZDU6AmTwkGlKvNoWfApWfwU3UupOB58pgcdYRC+uTb4cPXTCe5MTRJHSHo26J7ClGGw0tDIhqu.0LVpVlDoaXpZOPb0YcAhgjx4eaBGJtzOcCEaqSSBUMV5FFJp4mpQQU2s9seMFWc2EnEqW6OiIc6o5LqWa+1DoZOMugLhKcDoacfDD1FIncXs.0fzJeTuOVtTR8tqbmKoiXbkep2uGH16jnlOKuLX2ChJnEsaCdB0rE0yBLXK.wf58zbVDvNi2KhOL5s9t+PRP8vTybrf1c0PbrfJIzkUduU1heOJsB8UcaVen8YTbkOpWJLOj8m+5Vu2elB2u2UycVuWDOawE2C82AgkmUMiY84HtWD0PmUmmvKvUNBVdZDdrkVfTToE9r3hr9MreovZBWaQ35h+4tnQEMvGkiBMt.OZmJlGMr5tJXEqG7uSBKtqhsX82+sKpfeU2EUbcuqsu0y8isrp6s.yVe2O3jUbuEly5y9Isvp6t.QW8P1+.YHjXAvrWC7GBKTDGiDRenHrb.KC7qA9lr+NHDPQBCGfBmBGB9OG5.EoQx.jKiL24HDCLufwK.LRYH9AKgNqstXb.9Oi9f+yXnE9bj+te2znKm0VfXtz+BLIQBhYHjRRsx2UXFHoOI6VQuXo5GYDjQ3aZDhJ8UYBlgILggR4LqpXrzwmAIG7lHCE.SnJ7px57MUt8SNAIsmU0MrTxKQjQi39Y4nteNgpuyxDFxfT2yvj6uDBoOOEoLqnb1VkOCldRX18SlUfF.wz6mHcAU2yRCF.jNMM.LA4jDFRY5yJZmMEeCvwvjFCSjB+TilYvLCPLu+TTl0zOXoX7LnmvjDkeujF7BfTfO08l3ie48kDogTh+43uF7Zp9eDCDcgJ3rbDRIRLTZTDKQiRPhDBoQLrdSHmjC.HqLIiXpLCquThIROqmkc2uIotefVvfBKPQTRgAETQXnghw2cRpOsKonjRQ0kCEMWRwYCVO85t3RJOKn5Io.sfpAqj5hBdQpKpjpyy56ljtUYUm25ypbRikLx3f0RZ94t3BJtKtjxyEp39rtxqa8XKo959tjhSyB5mmTd7rdOJonfpQAsyEUZgvbpiCX0jla+GEy6M25LgoFloYGFT3ihqaxn6K2xboT6i91Hob6ntIf+sH3PXGJja1xKEkdJwbh6mvVvABokvLjkVS0f4J7YMJiZm7iC40yI9mbXiaXhvQx31OuaXEigCjMXJdrjA2y.qgYTxXE5IL8AXrz7Mzevj3y30JZSyRoO2TV2DQNPxXQ8pvWn7AinaDeCRorS5C13MBQaSh.ieMRHZKhR2NrphA1MCFHhU.Q7ZE2r3QbiijwuKpYAEwM3Ng3E6Z+1DwuKRCS2EwOHk3NotNJVlX7yJRCDqz0CVSo4pfZnPBkKpTxC10F2xXYTiy+EUD2XMEGKFKXFgLdyTB7kxvRFiHR6heW7yohnsW59gU0KdJNGiIyEQYtHxC1Akn6GaILKBRPLQB6bQLWjPz0TarVr9NQbLkQvqy1n6XGwUpnyvFA+LQIsWJi6LImcQPJhcnrAhN6k.CgUUtmZy0RxUfIqkIQ9qh4EZPza1vKEgeWqUQDNXMUEeZBuWuY4hV6geTzYoqr6KRGJZsL5NPE7GauGqFmYh9Zydxni3XHleQPIiImZMUFlVlbFIYOeRj6v7t42EdlPmwRn6C4ghLHlXaHNPXUM+TYOzEMGEZKkddrn4tHrc6htYjnDio4zhPM+OLbrjs9ueuHg3dH9S42G8zBwOD2FIg1d3MikPbuD2.VUyXozNd8fruiR1BHZPVvtMbU.+b80BMje1fQ2Ajy5yXeSB48feTspl+u1TaZQxWanOWHetjuOzmPTBWLgbe7CHK46kajLYHg97wKDHeQFNRDJaRntmAoMgHOLQvOSjAEQtKRDuKRl6YOLPDAgk6z.jWFKXGDj.OCttTQb1ScOkTsTDqEE1pkYta582YAgJF1cRdXWU5KxyZ59T4ePPPhVu9a8b6p.EZ2pgO.G1JtqJFhR3mDB12iBVM1pf8ulkkmn3eHF1lzzqWD.HT4cU2eSI3CTcGEneNq2ifcFbOCuygmU7mjD7wJuePXqxQvFz+EKLBr6z6SC+lO75zFKZnVkDkH7JUlEUagE+aXcn4v5P67tvN062rb8T.Z0DEYSLryPC+ZB.Xo4uYisCwxL6Fzz9FnvVUEop3pD+yrqRogoRz1FoQ30JrPLN7P8.UAaTP+jHWuF.sdpArqI8OBC6SZ92DA6Tarrze0n+J9VUEYbPJM6F1Ts8MLA6TZ+YmYWyNA6SZ+aPvF0F1pwy8.6Tq59+nY8A66ydSugV+l15pMrMn+wbvpyy1Z7YOd0gLVqxegsFf+YIXi5goQ9sH+6hf8pN64r6UbOkTK7YkwP0WaQMKOqvi1wp6GW9SJBHATweUokkoqGmk4+GFqeM3hR5nZf2eVDdsxydp6WS.1mBI.aUcGknHoH7piKVpON9rpt2qx7jgnBaN7.aMz3XOdkBaAUAlWkOGkT3mziWng1Uji47UMhB72DE1cXZCQQWUiIhBazLKvqJRE9UX2AIK7SxB6MBOGj9enGuRyVsE1nf+3JrWguJ8+sB6TOvtCyRSSOdgRGB60PjTDdQBCQ+lXejgVhOFosbfweYErSsf8IFOkDj.iHeKwJHZEYguIIRziWmDsrJ+I+y.B9vD4Uy3uzzH7xTYoRlLOGd757hsx7G+SRg8H7OH3UQ9qw5vze3eIOdMJzxQo+weSVXOZ7bXREY35ACslFBKrUk+CO.U.Njfcp9OOA6zbqRKbKvR+WB.9Ps7aNdnE1qB+PktB6SZgcGj+iVXyw3OYE1bPFB.vGmDRy.WfAdk+r+PevE336JWnNHAdFfu3003PYIdcxOZ8e8QMRxMX8jbDG0X8gYFQVhgLzb8XLkxdVelxI1i2DSWNm7nnBTlSdLW0H4L67bcUkesNTN0zjb1gqxoVEVbdlblcIxoGLQNonxi1jSMuJmbaV4kgxoGKRNAQgjUcYN8hbob5IYEHImcTr9LfxIHKmY.55JO+c94xL4jixoNIn7pHI0GFE+Q4jixpNJn3rzYY8bQV4gY8ZQPwsZEk1eEJl5j.VKqjZ876jD9TtCX7OXGql.+y4GZJby86YMUZztTtTDfBnQVh0Ttxe37FBmde3jKDNyNCMZKgILJSRWJzDYGVyf7WT7OrCqmB+0cX8T+m0X8YXYjenQaRg9wi1+ZZOdukvenLKvYnP379gSPgvY2GNy9l6IlyDyKEyumAdSkVZSvl.iHYDlRDv6ZqMLNxVPuSG3O6uB1eHIafJt1J59Eg9ybXB3E4CPbXB7A+OeULA9msLTC.gnRfHiunL5C83Cw7ECsZTdZBn.wNsKgsarA6RfeC83tL+GZBd46EZ8FOZ4O4AvD5vz10Xov8y+g3cFYrVQfIXJzaoEsOon8G.BaNHCOgMT4aH6Wiki6MyGn3O.DkzbzOLGfHkDDn5rpYPfPkFHZA5BDHVoABSss6unObBha+z8ZH5AbBmBsGbBitXp5PO3DPQw8vGVGDhsffEE.AKMXlv+a1XiJuwVk0ViMXltWsbipw9MZipALTeWia+ssck8SPzK6VZX2J6nvWMjCrhsJMfY9HU6kxlYUvliraRqFV.1Zz4OCC1ZDdMHgA6uQ0laBjUNUqRi8LeUQsFyvzfrUG6FYsxvxcBWu1aUTGaKcnE7HU3+FE1dnyzbDIN66J6tILquG41rl.OKcnYFVG5DpCFGPN2k4ulJryfKoKkOH8cVcnwEoqx+4gM86mCGrNhcvRy2pQpYSyg3OWBh.FKPLWmntK2UQWnPDEZXDrpjiiiavPIKC0mUEd7RLCiEnuRWgMxMaGvkbXafA69Ff+dVXCRwcMjhqArHMVT3qJa2iXxLKGeWpcN9vqvJrqvWVh+hpvNTjF1p6WIRLOBuD6PNrCaCg79F.A5OGZ8Z3tpCEtwVJzUo0tiZajaZVXOBl8Lt+er.Yk+0n4jegZviWm3+qDrGQwdjFrktmivq46BaQZNpumlIgWhXkxuEnEz7RapPE1ladILErs6L.+uXYo+GiW9ovpVRRwOgEVpgWJbeOuOh62SWmGuL8foRC5Z6.OBux.iww3AyTv9T9eSb8WLl1D7QAe+c73EYGQ3UpFScbU1p+G4rqzaafpPIPOvlzmJrKq3k93wqQNXeSMaUEsBz9KxiWYroRDDrK4E.1ixdIu+N1MYmeN+c1sHGMOvVqAqUFePvupK.rM0cNDw10Ejtvpgtz2oX7icgscPozqsC3TLFGHeGJ8KNA6M3Hw0R+64OCA6QO1z7enPhWTeWTWaKw2ZzuH6NUz+FKLhXqBiPOvdTCCUne7I9GDnOo9.JEnup7B6q4GDIMOUkFiJX259is6VXSfS9XLylZ7B6QvSrErYg+uVvlT6rt+DCQqOKCPDl8MzvVIp8N1vNIJ5Bhamhnf8w3eN1SjY3CQbdE1TjVvGiUbNPqpzbB1tv3Baxry5ffWz6aoAo6AscCLbgAlKME1tzeCm1P4wKRauTGGf5TE1c3zeFd75pcSb+aVN5zvjH7Jz1O6R8TMC8NqxTSuaRkznGXiNBr6mrtq7Np6OHaFbTg+ZOdoAgoJC9IJrOy+50e9YEqcRbd3LiJrU.YDJ6lv1fIWjFgWgZATX0nNjTEnHHFFpzXFQnAC..CMn.H3BEQYUT3av3Dqd2XECfFLG50t24nR9vWSoIdUNrsjyaXezgNIfaXSCrSUxuE.aJY1zI3FLTdnqP0wESfiWrIGjgCzHrOSNG8DtRXCx..u73NZPu9qR26zLt1sQ8BZvtgWYtKuqoE+Vz0laUa3LM2tO7+07Hai1mwRxfHoKZEA+bkEDpARBh5lh8txtRtO7+Jn8Ep4GrgsWg7VjispJYTDt3j94cTcTGDI0qPI0AnMbImBcT9MQmqzCZBDguTGDiA8UirsBVnLe+l5mHzq.PMEWPEFh3v1Io5svcdbcS1mqkIYKekL.Yl+fH2Ko+RxaIJR9GhFTQwslsR+TTcnHY8ILb32R0Kbo.xQOHenriu0Z9dNX2ATWI7Dhh2KwfEF1cHIgaNbRTqs.pGOdAjSJVFeqm8vgD8cxmWgxKRhNdhvxkNr9lnkJbkqK3PeLobsSZ5Jiy04WDyhYgh+L0beK5XqQZyJDxYjYNjvOrsx26Ir7jNgX.SqGJ+mawQcvgBWltB1268TFK0tng1nfZXgBcNjSWS81u0PWSOIgmAMQBRLzuM3S1yvzm90lzwDBxDEDQG3OBR3JGgLVhmVG.xaeLhyV.7eloexU+JpiTpOxo8gYMZixBSF5fhMELFbHhTNh1wWa+BHoVul5HNNNeC5nC1V3fvdqInBtR8WZpskCKTDJfMTbZjzxIqOxCTWHAxuOZV73VTI4A7ID5rIWZ9qzIz56dtTSH2Sbwlz5JywTT2BGCW1Gzt0eu4JUOfQI1oF60WRriOxyABFnhiZYOIoYdoUO5nXEhvHhX8.JSow1lEqRQO8Nkor3xdSOjHkpNW6RjyGMdDUcT15JSpm7p3SOuVT7UupLmn6qEhyI+SVfq5eXgHRbM+.v6QBIkOd8gQ1HhYmIKYJ528G9RZKTjBGfFj2Th8HJE3WsXkAwSWV6adRlfWX8caDDvmWoZR.8DtC2QR7VkzdljJzkG05IZRkzguGtVFirm0ciTsRvcnB6ESvPQIFLEi80O253MU9hbNgTu8.wob+uOufrg9dF48NdY8gsC1.I2Rcic+p5KVAvXZKLssrhIXom0GGQMAxhGbLufZk8qJPcHSNqSJlBIcARwIw4PlXEgrRiU9YF0JXp766UOM62q8Ml656hlDsMyKlCWjcBGBhtd06GrwC2ayEP4Q1vkoxOgRvvbXc4htwvwvWUNnpOFCSwP+CQdUe2LHi72nWNCiVrnSZXa2.Ttos8lli4AXExh2ZazM8hDcLRhVE89S5yvACknFHzyUGTNZZf7mpwObfJg7AMKGcjYYd8KQYdGVaP.349DhWlJfrbQxKASu.O9RGAgrAhS1eyqkV3ott1zqVFLtHqaITRLcIRGfKfVdoq7knwO.Wj3t36wZHeCs3NvOIjjmWVqxMC0iDszwgqvzZhLK6JmjLU.rjVaX7Aw46MsFDl2vDIiUJ9+jScS9JF4Aik.1VJP4d98vGX.1.UuWWt6PzFBAKhyInSnOKaY.2.l9TYDDuhQx3PqfXnfixGkumd.yqeh+Zh5UckCmTrlvOpYjIQBomvuPg9ruyjGekrLDH8dFRK5K8xT.Dkp2t2MmD94Gyo5Xn0QYP7wGJYfKk2ZoEP6skuelmKaT7X93TLjyvexAO6HoDvD2PQAgQLE7Q4d+7keabidAj1a+okrjv0fYJP0qnuBC6dK.5JLKr56ax1US+jqICBp9QRJsTdNnQzszvZikYDln6gFiR9CKhlGjArSlu+wWf.MTg4UtGws5Ju+9lTIabq8HkwOCP7fptNRCmYLQjv89BPHym2MHfh43rL+c+ZV7mAJQBrE4tWi0ggP4suJHW0w8x2fWM9I944knWQtl7cgTPv27WbNCqQOZYS2GrX2.xIqYblw1neq87XyXQPrVboWAxJ3.PsjRUOEN0PQ+5ieBK+ZK85UFBny8RmhaEGy76aC4UUscH1hDC7xMyz9KwbY0aVz0NN0BmP8DYMNKD31H22eSxALIyO78tp9HWBcauRWeFGsBHqaXnmWDPq6gKsHVCEk.vMV4txbrw3Nidz.KdGh7pYPnaEjhqSU9Ful5s36AhVHsqwLZVSkyGw.UBRP4cBXkiTE0qHkMCn4DXi7MkvDkERcGS0Dk9qTDzsmCEfFnD.21AhXdDPCugeE.ha56dAOUhMITHMI+yU2ursLiEsEtA6yU31xRvjmlknoyk6xeF8jnQccPXAarRimTpKp2fofXntKAURDVK7ppMP8FIHs1WPOUceAAh.n60ZCZx21EmpxKkahvojV30gLf6HbzzYVY9TNthoamAJOsViC5ONNIXV+bn8Qm8S7cqQn5GHQaWF1n42r2pRtd1K4YF+HEmKggHNoGU4SMG0Zm.wy.44D3P50lhKOfpaRburdQxh5EL10qB5yq1Pxc2wN0vvwb.BZXuZvmZLOcT0K5zKxnoneEXm9Vu4BQGjkDHqHcvUz2BDhmNkgbE8Ut4DHCPg0B9kO1Wrb2xP0gn1rid6hx20Qjufk29UMPUL1K5D2ugxbe9IJRiKQiMJwDNOAZ1mfNRPJzaWMlW0b8UILEqcfREvb.Kxj050W0ht.6HI3kfqH2lN26py5PuTNVJLwkVW2UUdK4Wa7HOIsQknHUkPJPRy4r0O5G2qCRyXeHRh2avY90SOorutQO3ka1TAaIc1HLl9vO4n6xuTFc4aJM1TxV8uFwmBtzbO6afHyqtJTGdDUzRqBz2InPRDu0nPZk06cRH1rcYuW4uPm86NsjDTy+K3BZp7gRUTbtCS1cSHzZk6c6Z75+YgtkWPgbqArUCwsBF3i0hFKsCFkTKvuZh8FqBpmiVvXsdeMjdwdULJFGNGwsLfW6u3uTkH6mCgK.Wyt3nhKR2QuJaZZb1VdttIJftys5e0fOakhgM8IQD8DDljK24orTWnsGoQvXqIMrA2IcHC1pOpIjf8OgDEW1JJ6FkcIlOupXE5ORfbmhH6Jb0Ju353vrYSDjAjHYmFhKEFO+W2IiarsUfVMfUOhSUEw6MpcyWmj+gmxaUhzLgHEekpoxvFEEARukXZNM06xAv+DwVIit5bfscG8lqtGzsSw8XQtJHY5Y.zymYJ8hnuJj3nZgk2rORi5u39j+g9pDpmM9MO+4em9K9CKkf7gUWBWwBJxUdpW+shwyi1NkgBrQP62Mq8tfEJxndj+VkbYkwlfUbZP9yG1zOF+9LBl2D9awcxcuyR5y5ZpCCZwKSQ2ovcfAZz2DMain4LXBLHX1fK2+OchFaK45uKgsRSK90ndHxaiNtqIFywQNYIU+M8zOp.s.jgdJDngun2Dg02H.B0zwiQ4FMsNR8r7sNJzzf3NGrEZU7lUycSHttiSNlcjuLjPK+1YLpxnFPL33xUz+8rIFiruF2AUWNZfgFlND98oAqyMGz6JV.DNMYOBx5vwPbxcn+0jHPJrVb3vl9X1b8+0O."
+                      FileName="C:\Users\lachy\Downloads\Bach Das Wohltemperierte Klavier I - Prelude &amp; Fuge in C min BWV-847.mid">
+              <TimeSignature NumBars="94.0" Nominator="4.0" Denominator="4.0" LoopStart="0.0"
+                             LoopEnd="1.0" Tempo="117.000117000117"/>
+            </MidiFile>
+          </MidiFiles>
+        </Processor>
+        <Processor Type="ScriptProcessor" ID="Interface" Bypassed="0">
+          <ChildProcessors/>
+          <Content>
+            <Control type="ScriptSlider" id="MasterTune" value="0.0"/>
+            <Control type="ScriptSlider" id="MasterVolume" value="1.0"/>
+            <Control type="ScriptButton" id="ScriptButton1" value="0.0"/>
+          </Content>
+          <UIData Source="Digital Bate Keyboard CollectionUIData"/>
+        </Processor>
+        <Processor Type="Transposer" ID="Transposer1" Bypassed="1" TransposeAmount="12.0">
+          <ChildProcessors/>
+        </Processor>
+      </ChildProcessors>
+    </Processor>
+    <Processor Type="ModulatorChain" ID="GainModulation" Bypassed="0" Intensity="1.0">
+      <ChildProcessors/>
+    </Processor>
+    <Processor Type="ModulatorChain" ID="PitchModulation" Bypassed="1" Intensity="0.0">
+      <ChildProcessors/>
+    </Processor>
+    <Processor Type="EffectChain" ID="FX" Bypassed="0">
+      <ChildProcessors/>
+    </Processor>
+    <Processor Type="SynthChain" ID="Stephen Saunders Clavichord" Bypassed="0"
+               Gain="1.0" Balance="0.0" VoiceLimit="256.0" KillFadeTime="20.0"
+               IconColour="0">
+      <ChildProcessors>
+        <Processor Type="MidiProcessorChain" ID="Midi Processor" Bypassed="0">
+          <ChildProcessors/>
+        </Processor>
+        <Processor Type="ModulatorChain" ID="GainModulation" Bypassed="0" Intensity="1.0">
+          <ChildProcessors/>
+        </Processor>
+        <Processor Type="ModulatorChain" ID="PitchModulation" Bypassed="1" Intensity="0.0">
+          <ChildProcessors/>
+        </Processor>
+        <Processor Type="EffectChain" ID="FX" Bypassed="0">
+          <ChildProcessors/>
+        </Processor>
+        <Processor Type="StreamingSampler" ID="Sustain" Bypassed="0" Gain="0.5069906711578369"
+                   Balance="0.0" VoiceLimit="256.0" KillFadeTime="20.0" IconColour="0"
+                   PreloadSize="8192.0" BufferSize="4096.0" VoiceAmount="256.0"
+                   SamplerRepeatMode="3.0" RRGroupAmount="1.0" PitchTracking="1.0"
+                   OneShot="0.0" CrossfadeGroups="0.0" Purged="0.0" Reversed="0.0"
+                   NumChannels="1" UseStaticMatrix="0.0" Group0Table="" Group1Table=""
+                   Group2Table="" Group3Table="" Group4Table="" Group5Table="" Group6Table=""
+                   Group7Table="" SampleMapID="SustainSamplesNoChoke">
+          <ChildProcessors>
+            <Processor Type="MidiProcessorChain" ID="Midi Processor" Bypassed="0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="GainModulation" Bypassed="0" Intensity="1.0">
+              <ChildProcessors>
+                <Processor Type="SimpleEnvelope" ID="DefaultEnvelope1" Bypassed="0" Monophonic="0.0"
+                           Retrigger="1.0" Intensity="1.0" Attack="5.0" Release="20.0" LinearMode="1.0">
+                  <ChildProcessors>
+                    <Processor Type="ModulatorChain" ID="Attack Time Modulation" Bypassed="0"
+                               Intensity="1.0">
+                      <ChildProcessors/>
+                    </Processor>
+                  </ChildProcessors>
+                </Processor>
+                <Processor Type="Velocity" ID="Velocity Modulator1" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" Inverted="0.0" DecibelMode="0.0" VelocityTableData="24......PhHh3C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Random" ID="Random Modulator1" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" RandomTableData="24......PDQj8C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="KeyNumber" ID="Notenumber Modulator1" Bypassed="0" Intensity="0.1000000014901161"
+                           MidiTableData="24..........9C...vO...f+.........vO">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="PitchModulation" Bypassed="0" Intensity="0.0">
+              <ChildProcessors>
+                <Processor Type="Constant" ID="SustainPitch" Bypassed="0" Intensity="0.01666666753590107"
+                           Bipolar="1">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Random" ID="Random Modulator2" Bypassed="0" Intensity="0.004166666883975267"
+                           Bipolar="1" UseTable="1.0" RandomTableData="">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="EffectChain" ID="FX" Bypassed="0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Sample Start" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Group Fade" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+          </ChildProcessors>
+          <RoutingMatrix NumSourceChannels="2" Channel0="0" Send0="-1" Channel1="1" Send1="-1"/>
+          <channels>
+            <channelData enabled="1" level="0.0" suffix=""/>
+          </channels>
+        </Processor>
+        <Processor Type="StreamingSampler" ID="Release" Bypassed="0" Gain="0.02238721214234829"
+                   Balance="0.0" VoiceLimit="256.0" KillFadeTime="20.0" IconColour="0"
+                   PreloadSize="8192.0" BufferSize="4096.0" VoiceAmount="256.0"
+                   SamplerRepeatMode="3.0" RRGroupAmount="1.0" PitchTracking="1.0"
+                   OneShot="0.0" CrossfadeGroups="0.0" Purged="0.0" Reversed="0.0"
+                   NumChannels="1" UseStaticMatrix="0.0" Group0Table="" Group1Table=""
+                   Group2Table="" Group3Table="" Group4Table="" Group5Table="" Group6Table=""
+                   Group7Table="" SampleMapID="ReleaseSamples">
+          <ChildProcessors>
+            <Processor Type="MidiProcessorChain" ID="Midi Processor" Bypassed="0">
+              <ChildProcessors>
+                <Processor Type="ReleaseTrigger" ID="Release Trigger1" Bypassed="0">
+                  <ChildProcessors/>
+                  <Content>
+                    <Control type="ScriptButton" id="TimeAttenuate" value="0.0"/>
+                    <Control type="ScriptSlider" id="Time" value="0.0"/>
+                    <Control type="ScriptTable" id="TimeTable" value="0.0" data=""/>
+                  </Content>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="GainModulation" Bypassed="0" Intensity="1.0">
+              <ChildProcessors>
+                <Processor Type="SimpleEnvelope" ID="DefaultEnvelope2" Bypassed="0" Monophonic="0.0"
+                           Retrigger="1.0" Intensity="1.0" Attack="1.0" Release="10.0" LinearMode="1.0">
+                  <ChildProcessors>
+                    <Processor Type="ModulatorChain" ID="Attack Time Modulation" Bypassed="0"
+                               Intensity="1.0">
+                      <ChildProcessors/>
+                    </Processor>
+                  </ChildProcessors>
+                </Processor>
+                <Processor Type="Velocity" ID="Velocity Modulator2" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" Inverted="0.0" DecibelMode="0.0" VelocityTableData="24......PhHh3C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="PitchModulation" Bypassed="0" Intensity="0.0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="EffectChain" ID="FX" Bypassed="0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Sample Start" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Group Fade" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+          </ChildProcessors>
+          <RoutingMatrix NumSourceChannels="2" Channel0="0" Send0="-1" Channel1="1" Send1="-1"/>
+          <channels>
+            <channelData enabled="1" level="0.0" suffix=""/>
+          </channels>
+        </Processor>
+        <Processor Type="StreamingSampler" ID="Choke Group 4" Bypassed="0" Gain="0.5069906711578369"
+                   Balance="0.0" VoiceLimit="256.0" KillFadeTime="20.0" IconColour="0"
+                   PreloadSize="8192.0" BufferSize="4096.0" VoiceAmount="256.0"
+                   SamplerRepeatMode="3.0" RRGroupAmount="1.0" PitchTracking="1.0"
+                   OneShot="0.0" CrossfadeGroups="0.0" Purged="0.0" Reversed="0.0"
+                   NumChannels="1" UseStaticMatrix="0.0" Group0Table="" Group1Table=""
+                   Group2Table="" Group3Table="" Group4Table="" Group5Table="" Group6Table=""
+                   Group7Table="" SampleMapID="ChokeGroup4">
+          <ChildProcessors>
+            <Processor Type="MidiProcessorChain" ID="Midi Processor" Bypassed="0">
+              <ChildProcessors>
+                <Processor Type="ScriptProcessor" ID="Script Processor4" Bypassed="0">
+                  <ChildProcessors/>
+                  <Content/>
+                  <UIData>
+                    <ContentProperties DeviceType="Desktop"/>
+                  </UIData>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="GainModulation" Bypassed="0" Intensity="1.0">
+              <ChildProcessors>
+                <Processor Type="SimpleEnvelope" ID="DefaultEnvelope6" Bypassed="0" Monophonic="0.0"
+                           Retrigger="1.0" Intensity="1.0" Attack="5.0" Release="20.0" LinearMode="1.0">
+                  <ChildProcessors>
+                    <Processor Type="ModulatorChain" ID="Attack Time Modulation" Bypassed="0"
+                               Intensity="1.0">
+                      <ChildProcessors/>
+                    </Processor>
+                  </ChildProcessors>
+                </Processor>
+                <Processor Type="Velocity" ID="Velocity Modulator6" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" Inverted="0.0" DecibelMode="0.0" VelocityTableData="24......PhHh3C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Random" ID="Random Modulator9" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" RandomTableData="24......PDQj8C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="KeyNumber" ID="Notenumber Modulator5" Bypassed="0" Intensity="0.1000000014901161"
+                           MidiTableData="24..........9C...vO...f+.........vO">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="PitchModulation" Bypassed="0" Intensity="0.0">
+              <ChildProcessors>
+                <Processor Type="Random" ID="Random Modulator10" Bypassed="0" Intensity="0.004166666883975267"
+                           Bipolar="1" UseTable="1.0" RandomTableData="">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Constant" ID="ChokePitch4" Bypassed="0" Intensity="0.01666666753590107"
+                           Bipolar="1">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="EffectChain" ID="FX" Bypassed="0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Sample Start" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Group Fade" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+          </ChildProcessors>
+          <RoutingMatrix NumSourceChannels="2" Channel0="0" Send0="-1" Channel1="1" Send1="-1"/>
+          <channels>
+            <channelData enabled="1" level="0.0" suffix=""/>
+          </channels>
+        </Processor>
+        <Processor Type="StreamingSampler" ID="Choke Group 5" Bypassed="0" Gain="0.5069906711578369"
+                   Balance="0.0" VoiceLimit="256.0" KillFadeTime="20.0" IconColour="0"
+                   PreloadSize="8192.0" BufferSize="4096.0" VoiceAmount="256.0"
+                   SamplerRepeatMode="3.0" RRGroupAmount="1.0" PitchTracking="1.0"
+                   OneShot="0.0" CrossfadeGroups="0.0" Purged="0.0" Reversed="0.0"
+                   NumChannels="1" UseStaticMatrix="0.0" Group0Table="" Group1Table=""
+                   Group2Table="" Group3Table="" Group4Table="" Group5Table="" Group6Table=""
+                   Group7Table="" SampleMapID="ChokeGroup5">
+          <ChildProcessors>
+            <Processor Type="MidiProcessorChain" ID="Midi Processor" Bypassed="0">
+              <ChildProcessors>
+                <Processor Type="ScriptProcessor" ID="Script Processor5" Bypassed="0">
+                  <ChildProcessors/>
+                  <Content/>
+                  <UIData>
+                    <ContentProperties DeviceType="Desktop"/>
+                  </UIData>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="GainModulation" Bypassed="0" Intensity="1.0">
+              <ChildProcessors>
+                <Processor Type="SimpleEnvelope" ID="DefaultEnvelope7" Bypassed="0" Monophonic="0.0"
+                           Retrigger="1.0" Intensity="1.0" Attack="5.0" Release="20.0" LinearMode="1.0">
+                  <ChildProcessors>
+                    <Processor Type="ModulatorChain" ID="Attack Time Modulation" Bypassed="0"
+                               Intensity="1.0">
+                      <ChildProcessors/>
+                    </Processor>
+                  </ChildProcessors>
+                </Processor>
+                <Processor Type="Velocity" ID="Velocity Modulator7" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" Inverted="0.0" DecibelMode="0.0" VelocityTableData="24......PhHh3C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Random" ID="Random Modulator11" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" RandomTableData="24......PDQj8C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="KeyNumber" ID="Notenumber Modulator6" Bypassed="0" Intensity="0.1000000014901161"
+                           MidiTableData="24..........9C...vO...f+.........vO">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="PitchModulation" Bypassed="0" Intensity="0.0">
+              <ChildProcessors>
+                <Processor Type="Random" ID="Random Modulator12" Bypassed="0" Intensity="0.004166666883975267"
+                           Bipolar="1" UseTable="1.0" RandomTableData="">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Constant" ID="ChokePitch5" Bypassed="0" Intensity="0.01666666753590107"
+                           Bipolar="1">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="EffectChain" ID="FX" Bypassed="0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Sample Start" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Group Fade" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+          </ChildProcessors>
+          <RoutingMatrix NumSourceChannels="2" Channel0="0" Send0="-1" Channel1="1" Send1="-1"/>
+          <channels>
+            <channelData enabled="1" level="0.0" suffix=""/>
+          </channels>
+        </Processor>
+        <Processor Type="StreamingSampler" ID="Choke Group 6" Bypassed="0" Gain="0.5069906711578369"
+                   Balance="0.0" VoiceLimit="256.0" KillFadeTime="20.0" IconColour="0"
+                   PreloadSize="8192.0" BufferSize="4096.0" VoiceAmount="256.0"
+                   SamplerRepeatMode="3.0" RRGroupAmount="1.0" PitchTracking="1.0"
+                   OneShot="0.0" CrossfadeGroups="0.0" Purged="0.0" Reversed="0.0"
+                   NumChannels="1" UseStaticMatrix="0.0" Group0Table="" Group1Table=""
+                   Group2Table="" Group3Table="" Group4Table="" Group5Table="" Group6Table=""
+                   Group7Table="" SampleMapID="ChokeGroup6">
+          <ChildProcessors>
+            <Processor Type="MidiProcessorChain" ID="Midi Processor" Bypassed="0">
+              <ChildProcessors>
+                <Processor Type="ScriptProcessor" ID="Script Processor6" Bypassed="0">
+                  <ChildProcessors/>
+                  <Content/>
+                  <UIData>
+                    <ContentProperties DeviceType="Desktop"/>
+                  </UIData>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="GainModulation" Bypassed="0" Intensity="1.0">
+              <ChildProcessors>
+                <Processor Type="SimpleEnvelope" ID="DefaultEnvelope8" Bypassed="0" Monophonic="0.0"
+                           Retrigger="1.0" Intensity="1.0" Attack="5.0" Release="20.0" LinearMode="1.0">
+                  <ChildProcessors>
+                    <Processor Type="ModulatorChain" ID="Attack Time Modulation" Bypassed="0"
+                               Intensity="1.0">
+                      <ChildProcessors/>
+                    </Processor>
+                  </ChildProcessors>
+                </Processor>
+                <Processor Type="Velocity" ID="Velocity Modulator8" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" Inverted="0.0" DecibelMode="0.0" VelocityTableData="24......PhHh3C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Random" ID="Random Modulator13" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" RandomTableData="24......PDQj8C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="KeyNumber" ID="Notenumber Modulator7" Bypassed="0" Intensity="0.1000000014901161"
+                           MidiTableData="24..........9C...vO...f+.........vO">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="PitchModulation" Bypassed="0" Intensity="0.0">
+              <ChildProcessors>
+                <Processor Type="Random" ID="Random Modulator14" Bypassed="0" Intensity="0.004166666883975267"
+                           Bipolar="1" UseTable="1.0" RandomTableData="">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Constant" ID="ChokePitch6" Bypassed="0" Intensity="0.01666666753590107"
+                           Bipolar="1">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="EffectChain" ID="FX" Bypassed="0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Sample Start" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Group Fade" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+          </ChildProcessors>
+          <RoutingMatrix NumSourceChannels="2" Channel0="0" Send0="-1" Channel1="1" Send1="-1"/>
+          <channels>
+            <channelData enabled="1" level="0.0" suffix=""/>
+          </channels>
+        </Processor>
+        <Processor Type="StreamingSampler" ID="Choke Group 7" Bypassed="0" Gain="0.5069906711578369"
+                   Balance="0.0" VoiceLimit="256.0" KillFadeTime="20.0" IconColour="0"
+                   PreloadSize="8192.0" BufferSize="4096.0" VoiceAmount="256.0"
+                   SamplerRepeatMode="3.0" RRGroupAmount="1.0" PitchTracking="1.0"
+                   OneShot="0.0" CrossfadeGroups="0.0" Purged="0.0" Reversed="0.0"
+                   NumChannels="1" UseStaticMatrix="0.0" Group0Table="" Group1Table=""
+                   Group2Table="" Group3Table="" Group4Table="" Group5Table="" Group6Table=""
+                   Group7Table="" SampleMapID="ChokeGroup7">
+          <ChildProcessors>
+            <Processor Type="MidiProcessorChain" ID="Midi Processor" Bypassed="0">
+              <ChildProcessors>
+                <Processor Type="ScriptProcessor" ID="Script Processor7" Bypassed="0">
+                  <ChildProcessors/>
+                  <Content/>
+                  <UIData>
+                    <ContentProperties DeviceType="Desktop"/>
+                  </UIData>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="GainModulation" Bypassed="0" Intensity="1.0">
+              <ChildProcessors>
+                <Processor Type="SimpleEnvelope" ID="DefaultEnvelope9" Bypassed="0" Monophonic="0.0"
+                           Retrigger="1.0" Intensity="1.0" Attack="5.0" Release="20.0" LinearMode="1.0">
+                  <ChildProcessors>
+                    <Processor Type="ModulatorChain" ID="Attack Time Modulation" Bypassed="0"
+                               Intensity="1.0">
+                      <ChildProcessors/>
+                    </Processor>
+                  </ChildProcessors>
+                </Processor>
+                <Processor Type="Velocity" ID="Velocity Modulator9" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" Inverted="0.0" DecibelMode="0.0" VelocityTableData="24......PhHh3C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Random" ID="Random Modulator15" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" RandomTableData="24......PDQj8C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="KeyNumber" ID="Notenumber Modulator8" Bypassed="0" Intensity="0.1000000014901161"
+                           MidiTableData="24..........9C...vO...f+.........vO">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="PitchModulation" Bypassed="0" Intensity="0.0">
+              <ChildProcessors>
+                <Processor Type="Random" ID="Random Modulator16" Bypassed="0" Intensity="0.004166666883975267"
+                           Bipolar="1" UseTable="1.0" RandomTableData="">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Constant" ID="ChokePitch7" Bypassed="0" Intensity="0.01666666753590107"
+                           Bipolar="1">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="EffectChain" ID="FX" Bypassed="0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Sample Start" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Group Fade" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+          </ChildProcessors>
+          <RoutingMatrix NumSourceChannels="2" Channel0="0" Send0="-1" Channel1="1" Send1="-1"/>
+          <channels>
+            <channelData enabled="1" level="0.0" suffix=""/>
+          </channels>
+        </Processor>
+        <Processor Type="StreamingSampler" ID="Choke Group 8" Bypassed="0" Gain="0.5069906711578369"
+                   Balance="0.0" VoiceLimit="256.0" KillFadeTime="20.0" IconColour="0"
+                   PreloadSize="8192.0" BufferSize="4096.0" VoiceAmount="256.0"
+                   SamplerRepeatMode="3.0" RRGroupAmount="1.0" PitchTracking="1.0"
+                   OneShot="0.0" CrossfadeGroups="0.0" Purged="0.0" Reversed="0.0"
+                   NumChannels="1" UseStaticMatrix="0.0" Group0Table="" Group1Table=""
+                   Group2Table="" Group3Table="" Group4Table="" Group5Table="" Group6Table=""
+                   Group7Table="" SampleMapID="ChokeGroup8">
+          <ChildProcessors>
+            <Processor Type="MidiProcessorChain" ID="Midi Processor" Bypassed="0">
+              <ChildProcessors>
+                <Processor Type="ScriptProcessor" ID="Script Processor8" Bypassed="0">
+                  <ChildProcessors/>
+                  <Content/>
+                  <UIData>
+                    <ContentProperties DeviceType="Desktop"/>
+                  </UIData>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="GainModulation" Bypassed="0" Intensity="1.0">
+              <ChildProcessors>
+                <Processor Type="SimpleEnvelope" ID="DefaultEnvelope10" Bypassed="0" Monophonic="0.0"
+                           Retrigger="1.0" Intensity="1.0" Attack="5.0" Release="20.0" LinearMode="1.0">
+                  <ChildProcessors>
+                    <Processor Type="ModulatorChain" ID="Attack Time Modulation" Bypassed="0"
+                               Intensity="1.0">
+                      <ChildProcessors/>
+                    </Processor>
+                  </ChildProcessors>
+                </Processor>
+                <Processor Type="Velocity" ID="Velocity Modulator10" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" Inverted="0.0" DecibelMode="0.0" VelocityTableData="24......PhHh3C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Random" ID="Random Modulator17" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" RandomTableData="24......PDQj8C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="KeyNumber" ID="Notenumber Modulator9" Bypassed="0" Intensity="0.1000000014901161"
+                           MidiTableData="24..........9C...vO...f+.........vO">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="PitchModulation" Bypassed="0" Intensity="0.0">
+              <ChildProcessors>
+                <Processor Type="Random" ID="Random Modulator18" Bypassed="0" Intensity="0.004166666883975267"
+                           Bipolar="1" UseTable="1.0" RandomTableData="">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Constant" ID="ChokePitch8" Bypassed="0" Intensity="0.01666666753590107"
+                           Bipolar="1">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="EffectChain" ID="FX" Bypassed="0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Sample Start" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Group Fade" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+          </ChildProcessors>
+          <RoutingMatrix NumSourceChannels="2" Channel0="0" Send0="-1" Channel1="1" Send1="-1"/>
+          <channels>
+            <channelData enabled="1" level="0.0" suffix=""/>
+          </channels>
+        </Processor>
+        <Processor Type="StreamingSampler" ID="Choke Group 9" Bypassed="0" Gain="0.5069906711578369"
+                   Balance="0.0" VoiceLimit="256.0" KillFadeTime="20.0" IconColour="0"
+                   PreloadSize="8192.0" BufferSize="4096.0" VoiceAmount="256.0"
+                   SamplerRepeatMode="3.0" RRGroupAmount="1.0" PitchTracking="1.0"
+                   OneShot="0.0" CrossfadeGroups="0.0" Purged="0.0" Reversed="0.0"
+                   NumChannels="1" UseStaticMatrix="0.0" Group0Table="" Group1Table=""
+                   Group2Table="" Group3Table="" Group4Table="" Group5Table="" Group6Table=""
+                   Group7Table="" SampleMapID="ChokeGroup9">
+          <ChildProcessors>
+            <Processor Type="MidiProcessorChain" ID="Midi Processor" Bypassed="0">
+              <ChildProcessors>
+                <Processor Type="ScriptProcessor" ID="Script Processor9" Bypassed="0">
+                  <ChildProcessors/>
+                  <Content/>
+                  <UIData>
+                    <ContentProperties DeviceType="Desktop"/>
+                  </UIData>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="GainModulation" Bypassed="0" Intensity="1.0">
+              <ChildProcessors>
+                <Processor Type="SimpleEnvelope" ID="DefaultEnvelope11" Bypassed="0" Monophonic="0.0"
+                           Retrigger="1.0" Intensity="1.0" Attack="5.0" Release="20.0" LinearMode="1.0">
+                  <ChildProcessors>
+                    <Processor Type="ModulatorChain" ID="Attack Time Modulation" Bypassed="0"
+                               Intensity="1.0">
+                      <ChildProcessors/>
+                    </Processor>
+                  </ChildProcessors>
+                </Processor>
+                <Processor Type="Velocity" ID="Velocity Modulator11" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" Inverted="0.0" DecibelMode="0.0" VelocityTableData="24......PhHh3C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Random" ID="Random Modulator19" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" RandomTableData="24......PDQj8C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="KeyNumber" ID="Notenumber Modulator10" Bypassed="0" Intensity="0.1000000014901161"
+                           MidiTableData="24..........9C...vO...f+.........vO">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="PitchModulation" Bypassed="0" Intensity="0.0">
+              <ChildProcessors>
+                <Processor Type="Random" ID="Random Modulator20" Bypassed="0" Intensity="0.004166666883975267"
+                           Bipolar="1" UseTable="1.0" RandomTableData="">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Constant" ID="ChokePitch9" Bypassed="0" Intensity="0.01666666753590107"
+                           Bipolar="1">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="EffectChain" ID="FX" Bypassed="0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Sample Start" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Group Fade" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+          </ChildProcessors>
+          <RoutingMatrix NumSourceChannels="2" Channel0="0" Send0="-1" Channel1="1" Send1="-1"/>
+          <channels>
+            <channelData enabled="1" level="0.0" suffix=""/>
+          </channels>
+        </Processor>
+        <Processor Type="StreamingSampler" ID="Choke Group 10" Bypassed="0" Gain="0.5069906711578369"
+                   Balance="0.0" VoiceLimit="256.0" KillFadeTime="20.0" IconColour="0"
+                   PreloadSize="8192.0" BufferSize="4096.0" VoiceAmount="256.0"
+                   SamplerRepeatMode="3.0" RRGroupAmount="1.0" PitchTracking="1.0"
+                   OneShot="0.0" CrossfadeGroups="0.0" Purged="0.0" Reversed="0.0"
+                   NumChannels="1" UseStaticMatrix="0.0" Group0Table="" Group1Table=""
+                   Group2Table="" Group3Table="" Group4Table="" Group5Table="" Group6Table=""
+                   Group7Table="" SampleMapID="ChokeGroup10">
+          <ChildProcessors>
+            <Processor Type="MidiProcessorChain" ID="Midi Processor" Bypassed="0">
+              <ChildProcessors>
+                <Processor Type="ScriptProcessor" ID="Script Processor10" Bypassed="0">
+                  <ChildProcessors/>
+                  <Content/>
+                  <UIData>
+                    <ContentProperties DeviceType="Desktop"/>
+                  </UIData>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="GainModulation" Bypassed="0" Intensity="1.0">
+              <ChildProcessors>
+                <Processor Type="SimpleEnvelope" ID="DefaultEnvelope12" Bypassed="0" Monophonic="0.0"
+                           Retrigger="1.0" Intensity="1.0" Attack="5.0" Release="20.0" LinearMode="1.0">
+                  <ChildProcessors>
+                    <Processor Type="ModulatorChain" ID="Attack Time Modulation" Bypassed="0"
+                               Intensity="1.0">
+                      <ChildProcessors/>
+                    </Processor>
+                  </ChildProcessors>
+                </Processor>
+                <Processor Type="Velocity" ID="Velocity Modulator12" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" Inverted="0.0" DecibelMode="0.0" VelocityTableData="24......PhHh3C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Random" ID="Random Modulator21" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" RandomTableData="24......PDQj8C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="KeyNumber" ID="Notenumber Modulator11" Bypassed="0" Intensity="0.1000000014901161"
+                           MidiTableData="24..........9C...vO...f+.........vO">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="PitchModulation" Bypassed="0" Intensity="0.0">
+              <ChildProcessors>
+                <Processor Type="Random" ID="Random Modulator22" Bypassed="0" Intensity="0.004166666883975267"
+                           Bipolar="1" UseTable="1.0" RandomTableData="">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Constant" ID="ChokePitch10" Bypassed="0" Intensity="0.01666666753590107"
+                           Bipolar="1">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="EffectChain" ID="FX" Bypassed="0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Sample Start" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Group Fade" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+          </ChildProcessors>
+          <RoutingMatrix NumSourceChannels="2" Channel0="0" Send0="-1" Channel1="1" Send1="-1"/>
+          <channels>
+            <channelData enabled="1" level="0.0" suffix=""/>
+          </channels>
+        </Processor>
+        <Processor Type="StreamingSampler" ID="Choke Group 11" Bypassed="0" Gain="0.5069906711578369"
+                   Balance="0.0" VoiceLimit="256.0" KillFadeTime="20.0" IconColour="0"
+                   PreloadSize="8192.0" BufferSize="4096.0" VoiceAmount="256.0"
+                   SamplerRepeatMode="3.0" RRGroupAmount="1.0" PitchTracking="1.0"
+                   OneShot="0.0" CrossfadeGroups="0.0" Purged="0.0" Reversed="0.0"
+                   NumChannels="1" UseStaticMatrix="0.0" Group0Table="" Group1Table=""
+                   Group2Table="" Group3Table="" Group4Table="" Group5Table="" Group6Table=""
+                   Group7Table="" SampleMapID="ChokeGroup11">
+          <ChildProcessors>
+            <Processor Type="MidiProcessorChain" ID="Midi Processor" Bypassed="0">
+              <ChildProcessors>
+                <Processor Type="ScriptProcessor" ID="Script Processor11" Bypassed="0">
+                  <ChildProcessors/>
+                  <Content/>
+                  <UIData>
+                    <ContentProperties DeviceType="Desktop"/>
+                  </UIData>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="GainModulation" Bypassed="0" Intensity="1.0">
+              <ChildProcessors>
+                <Processor Type="SimpleEnvelope" ID="DefaultEnvelope13" Bypassed="0" Monophonic="0.0"
+                           Retrigger="1.0" Intensity="1.0" Attack="5.0" Release="20.0" LinearMode="1.0">
+                  <ChildProcessors>
+                    <Processor Type="ModulatorChain" ID="Attack Time Modulation" Bypassed="0"
+                               Intensity="1.0">
+                      <ChildProcessors/>
+                    </Processor>
+                  </ChildProcessors>
+                </Processor>
+                <Processor Type="Velocity" ID="Velocity Modulator13" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" Inverted="0.0" DecibelMode="0.0" VelocityTableData="24......PhHh3C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Random" ID="Random Modulator23" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" RandomTableData="24......PDQj8C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="KeyNumber" ID="Notenumber Modulator12" Bypassed="0" Intensity="0.1000000014901161"
+                           MidiTableData="24..........9C...vO...f+.........vO">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="PitchModulation" Bypassed="0" Intensity="0.0">
+              <ChildProcessors>
+                <Processor Type="Random" ID="Random Modulator24" Bypassed="0" Intensity="0.004166666883975267"
+                           Bipolar="1" UseTable="1.0" RandomTableData="">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Constant" ID="ChokePitch11" Bypassed="0" Intensity="0.01666666753590107"
+                           Bipolar="1">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="EffectChain" ID="FX" Bypassed="0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Sample Start" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Group Fade" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+          </ChildProcessors>
+          <RoutingMatrix NumSourceChannels="2" Channel0="0" Send0="-1" Channel1="1" Send1="-1"/>
+          <channels>
+            <channelData enabled="1" level="0.0" suffix=""/>
+          </channels>
+        </Processor>
+        <Processor Type="StreamingSampler" ID="Choke Group 12" Bypassed="0" Gain="0.5069906711578369"
+                   Balance="0.0" VoiceLimit="256.0" KillFadeTime="20.0" IconColour="0"
+                   PreloadSize="8192.0" BufferSize="4096.0" VoiceAmount="256.0"
+                   SamplerRepeatMode="3.0" RRGroupAmount="1.0" PitchTracking="1.0"
+                   OneShot="0.0" CrossfadeGroups="0.0" Purged="0.0" Reversed="0.0"
+                   NumChannels="1" UseStaticMatrix="0.0" Group0Table="" Group1Table=""
+                   Group2Table="" Group3Table="" Group4Table="" Group5Table="" Group6Table=""
+                   Group7Table="" SampleMapID="ChokeGroup12">
+          <ChildProcessors>
+            <Processor Type="MidiProcessorChain" ID="Midi Processor" Bypassed="0">
+              <ChildProcessors>
+                <Processor Type="ScriptProcessor" ID="Script Processor12" Bypassed="0">
+                  <ChildProcessors/>
+                  <Content/>
+                  <UIData>
+                    <ContentProperties DeviceType="Desktop"/>
+                  </UIData>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="GainModulation" Bypassed="0" Intensity="1.0">
+              <ChildProcessors>
+                <Processor Type="SimpleEnvelope" ID="DefaultEnvelope14" Bypassed="0" Monophonic="0.0"
+                           Retrigger="1.0" Intensity="1.0" Attack="5.0" Release="20.0" LinearMode="1.0">
+                  <ChildProcessors>
+                    <Processor Type="ModulatorChain" ID="Attack Time Modulation" Bypassed="0"
+                               Intensity="1.0">
+                      <ChildProcessors/>
+                    </Processor>
+                  </ChildProcessors>
+                </Processor>
+                <Processor Type="Velocity" ID="Velocity Modulator14" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" Inverted="0.0" DecibelMode="0.0" VelocityTableData="24......PhHh3C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Random" ID="Random Modulator25" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" RandomTableData="24......PDQj8C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="KeyNumber" ID="Notenumber Modulator13" Bypassed="0" Intensity="0.1000000014901161"
+                           MidiTableData="24..........9C...vO...f+.........vO">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="PitchModulation" Bypassed="0" Intensity="0.0">
+              <ChildProcessors>
+                <Processor Type="Random" ID="Random Modulator26" Bypassed="0" Intensity="0.004166666883975267"
+                           Bipolar="1" UseTable="1.0" RandomTableData="">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Constant" ID="ChokePitch12" Bypassed="0" Intensity="0.01666666753590107"
+                           Bipolar="1">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="EffectChain" ID="FX" Bypassed="0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Sample Start" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Group Fade" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+          </ChildProcessors>
+          <RoutingMatrix NumSourceChannels="2" Channel0="0" Send0="-1" Channel1="1" Send1="-1"/>
+          <channels>
+            <channelData enabled="1" level="0.0" suffix=""/>
+          </channels>
+        </Processor>
+        <Processor Type="StreamingSampler" ID="Choke Group 13" Bypassed="0" Gain="0.5069906711578369"
+                   Balance="0.0" VoiceLimit="256.0" KillFadeTime="20.0" IconColour="0"
+                   PreloadSize="8192.0" BufferSize="4096.0" VoiceAmount="256.0"
+                   SamplerRepeatMode="3.0" RRGroupAmount="1.0" PitchTracking="1.0"
+                   OneShot="0.0" CrossfadeGroups="0.0" Purged="0.0" Reversed="0.0"
+                   NumChannels="1" UseStaticMatrix="0.0" Group0Table="" Group1Table=""
+                   Group2Table="" Group3Table="" Group4Table="" Group5Table="" Group6Table=""
+                   Group7Table="" SampleMapID="ChokeGroup13">
+          <ChildProcessors>
+            <Processor Type="MidiProcessorChain" ID="Midi Processor" Bypassed="0">
+              <ChildProcessors>
+                <Processor Type="ScriptProcessor" ID="Script Processor13" Bypassed="0">
+                  <ChildProcessors/>
+                  <Content/>
+                  <UIData>
+                    <ContentProperties DeviceType="Desktop"/>
+                  </UIData>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="GainModulation" Bypassed="0" Intensity="1.0">
+              <ChildProcessors>
+                <Processor Type="SimpleEnvelope" ID="DefaultEnvelope15" Bypassed="0" Monophonic="0.0"
+                           Retrigger="1.0" Intensity="1.0" Attack="5.0" Release="20.0" LinearMode="1.0">
+                  <ChildProcessors>
+                    <Processor Type="ModulatorChain" ID="Attack Time Modulation" Bypassed="0"
+                               Intensity="1.0">
+                      <ChildProcessors/>
+                    </Processor>
+                  </ChildProcessors>
+                </Processor>
+                <Processor Type="Velocity" ID="Velocity Modulator15" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" Inverted="0.0" DecibelMode="0.0" VelocityTableData="24......PhHh3C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Random" ID="Random Modulator27" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" RandomTableData="24......PDQj8C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="KeyNumber" ID="Notenumber Modulator14" Bypassed="0" Intensity="0.1000000014901161"
+                           MidiTableData="24..........9C...vO...f+.........vO">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="PitchModulation" Bypassed="0" Intensity="0.0">
+              <ChildProcessors>
+                <Processor Type="Random" ID="Random Modulator28" Bypassed="0" Intensity="0.004166666883975267"
+                           Bipolar="1" UseTable="1.0" RandomTableData="">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Constant" ID="ChokePitch13" Bypassed="0" Intensity="0.01666666753590107"
+                           Bipolar="1">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="EffectChain" ID="FX" Bypassed="0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Sample Start" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Group Fade" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+          </ChildProcessors>
+          <RoutingMatrix NumSourceChannels="2" Channel0="0" Send0="-1" Channel1="1" Send1="-1"/>
+          <channels>
+            <channelData enabled="1" level="0.0" suffix=""/>
+          </channels>
+        </Processor>
+        <Processor Type="StreamingSampler" ID="Choke Group 14" Bypassed="0" Gain="0.5069906711578369"
+                   Balance="0.0" VoiceLimit="256.0" KillFadeTime="20.0" IconColour="0"
+                   PreloadSize="8192.0" BufferSize="4096.0" VoiceAmount="256.0"
+                   SamplerRepeatMode="3.0" RRGroupAmount="1.0" PitchTracking="1.0"
+                   OneShot="0.0" CrossfadeGroups="0.0" Purged="0.0" Reversed="0.0"
+                   NumChannels="1" UseStaticMatrix="0.0" Group0Table="" Group1Table=""
+                   Group2Table="" Group3Table="" Group4Table="" Group5Table="" Group6Table=""
+                   Group7Table="" SampleMapID="ChokeGroup14">
+          <ChildProcessors>
+            <Processor Type="MidiProcessorChain" ID="Midi Processor" Bypassed="0">
+              <ChildProcessors>
+                <Processor Type="ScriptProcessor" ID="Script Processor14" Bypassed="0">
+                  <ChildProcessors/>
+                  <Content/>
+                  <UIData>
+                    <ContentProperties DeviceType="Desktop"/>
+                  </UIData>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="GainModulation" Bypassed="0" Intensity="1.0">
+              <ChildProcessors>
+                <Processor Type="SimpleEnvelope" ID="DefaultEnvelope16" Bypassed="0" Monophonic="0.0"
+                           Retrigger="1.0" Intensity="1.0" Attack="5.0" Release="20.0" LinearMode="1.0">
+                  <ChildProcessors>
+                    <Processor Type="ModulatorChain" ID="Attack Time Modulation" Bypassed="0"
+                               Intensity="1.0">
+                      <ChildProcessors/>
+                    </Processor>
+                  </ChildProcessors>
+                </Processor>
+                <Processor Type="Velocity" ID="Velocity Modulator16" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" Inverted="0.0" DecibelMode="0.0" VelocityTableData="24......PhHh3C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Random" ID="Random Modulator29" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" RandomTableData="24......PDQj8C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="KeyNumber" ID="Notenumber Modulator15" Bypassed="0" Intensity="0.1000000014901161"
+                           MidiTableData="24..........9C...vO...f+.........vO">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="PitchModulation" Bypassed="0" Intensity="0.0">
+              <ChildProcessors>
+                <Processor Type="Random" ID="Random Modulator30" Bypassed="0" Intensity="0.004166666883975267"
+                           Bipolar="1" UseTable="1.0" RandomTableData="">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Constant" ID="ChokePitch14" Bypassed="0" Intensity="0.01666666753590107"
+                           Bipolar="1">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="EffectChain" ID="FX" Bypassed="0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Sample Start" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Group Fade" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+          </ChildProcessors>
+          <RoutingMatrix NumSourceChannels="2" Channel0="0" Send0="-1" Channel1="1" Send1="-1"/>
+          <channels>
+            <channelData enabled="1" level="0.0" suffix=""/>
+          </channels>
+        </Processor>
+        <Processor Type="StreamingSampler" ID="Choke Group 15" Bypassed="0" Gain="0.5069906711578369"
+                   Balance="0.0" VoiceLimit="256.0" KillFadeTime="20.0" IconColour="0"
+                   PreloadSize="8192.0" BufferSize="4096.0" VoiceAmount="256.0"
+                   SamplerRepeatMode="3.0" RRGroupAmount="1.0" PitchTracking="1.0"
+                   OneShot="0.0" CrossfadeGroups="0.0" Purged="0.0" Reversed="0.0"
+                   NumChannels="1" UseStaticMatrix="0.0" Group0Table="" Group1Table=""
+                   Group2Table="" Group3Table="" Group4Table="" Group5Table="" Group6Table=""
+                   Group7Table="" SampleMapID="ChokeGroup15">
+          <ChildProcessors>
+            <Processor Type="MidiProcessorChain" ID="Midi Processor" Bypassed="0">
+              <ChildProcessors>
+                <Processor Type="ScriptProcessor" ID="Script Processor15" Bypassed="0">
+                  <ChildProcessors/>
+                  <Content/>
+                  <UIData>
+                    <ContentProperties DeviceType="Desktop"/>
+                  </UIData>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="GainModulation" Bypassed="0" Intensity="1.0">
+              <ChildProcessors>
+                <Processor Type="SimpleEnvelope" ID="DefaultEnvelope17" Bypassed="0" Monophonic="0.0"
+                           Retrigger="1.0" Intensity="1.0" Attack="5.0" Release="20.0" LinearMode="1.0">
+                  <ChildProcessors>
+                    <Processor Type="ModulatorChain" ID="Attack Time Modulation" Bypassed="0"
+                               Intensity="1.0">
+                      <ChildProcessors/>
+                    </Processor>
+                  </ChildProcessors>
+                </Processor>
+                <Processor Type="Velocity" ID="Velocity Modulator17" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" Inverted="0.0" DecibelMode="0.0" VelocityTableData="24......PhHh3C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Random" ID="Random Modulator31" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" RandomTableData="24......PDQj8C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="KeyNumber" ID="Notenumber Modulator16" Bypassed="0" Intensity="0.1000000014901161"
+                           MidiTableData="24..........9C...vO...f+.........vO">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="PitchModulation" Bypassed="0" Intensity="0.0">
+              <ChildProcessors>
+                <Processor Type="Random" ID="Random Modulator32" Bypassed="0" Intensity="0.004166666883975267"
+                           Bipolar="1" UseTable="1.0" RandomTableData="">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Constant" ID="ChokePitch15" Bypassed="0" Intensity="0.01666666753590107"
+                           Bipolar="1">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="EffectChain" ID="FX" Bypassed="0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Sample Start" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Group Fade" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+          </ChildProcessors>
+          <RoutingMatrix NumSourceChannels="2" Channel0="0" Send0="-1" Channel1="1" Send1="-1"/>
+          <channels>
+            <channelData enabled="1" level="0.0" suffix=""/>
+          </channels>
+        </Processor>
+        <Processor Type="StreamingSampler" ID="Choke Group 1" Bypassed="0" Gain="0.5069906711578369"
+                   Balance="0.0" VoiceLimit="256.0" KillFadeTime="20.0" IconColour="0"
+                   PreloadSize="8192.0" BufferSize="4096.0" VoiceAmount="256.0"
+                   SamplerRepeatMode="3.0" RRGroupAmount="1.0" PitchTracking="1.0"
+                   OneShot="0.0" CrossfadeGroups="0.0" Purged="0.0" Reversed="0.0"
+                   NumChannels="1" UseStaticMatrix="0.0" Group0Table="" Group1Table=""
+                   Group2Table="" Group3Table="" Group4Table="" Group5Table="" Group6Table=""
+                   Group7Table="" SampleMapID="ChokeGroup1">
+          <ChildProcessors>
+            <Processor Type="MidiProcessorChain" ID="Midi Processor" Bypassed="0">
+              <ChildProcessors>
+                <Processor Type="ScriptProcessor" ID="Script Processor13" Bypassed="0">
+                  <ChildProcessors/>
+                  <Content/>
+                  <UIData>
+                    <ContentProperties DeviceType="Desktop"/>
+                  </UIData>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="GainModulation" Bypassed="0" Intensity="1.0">
+              <ChildProcessors>
+                <Processor Type="SimpleEnvelope" ID="DefaultEnvelope15" Bypassed="0" Monophonic="0.0"
+                           Retrigger="1.0" Intensity="1.0" Attack="5.0" Release="20.0" LinearMode="1.0">
+                  <ChildProcessors>
+                    <Processor Type="ModulatorChain" ID="Attack Time Modulation" Bypassed="0"
+                               Intensity="1.0">
+                      <ChildProcessors/>
+                    </Processor>
+                  </ChildProcessors>
+                </Processor>
+                <Processor Type="Velocity" ID="Velocity Modulator15" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" Inverted="0.0" DecibelMode="0.0" VelocityTableData="24......PhHh3C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Random" ID="Random Modulator27" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" RandomTableData="24......PDQj8C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="KeyNumber" ID="Notenumber Modulator14" Bypassed="0" Intensity="0.1000000014901161"
+                           MidiTableData="24..........9C...vO...f+.........vO">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="PitchModulation" Bypassed="0" Intensity="0.0">
+              <ChildProcessors>
+                <Processor Type="Random" ID="Random Modulator28" Bypassed="0" Intensity="0.004166666883975267"
+                           Bipolar="1" UseTable="1.0" RandomTableData="">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Constant" ID="ChokePitch1" Bypassed="0" Intensity="0.01666666753590107"
+                           Bipolar="1">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="EffectChain" ID="FX" Bypassed="0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Sample Start" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Group Fade" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+          </ChildProcessors>
+          <RoutingMatrix NumSourceChannels="2" Channel0="0" Send0="-1" Channel1="1" Send1="-1"/>
+          <channels>
+            <channelData enabled="1" level="0.0" suffix=""/>
+          </channels>
+        </Processor>
+        <Processor Type="StreamingSampler" ID="Choke Group 2" Bypassed="0" Gain="0.5069906711578369"
+                   Balance="0.0" VoiceLimit="256.0" KillFadeTime="20.0" IconColour="0"
+                   PreloadSize="8192.0" BufferSize="4096.0" VoiceAmount="256.0"
+                   SamplerRepeatMode="3.0" RRGroupAmount="1.0" PitchTracking="1.0"
+                   OneShot="0.0" CrossfadeGroups="0.0" Purged="0.0" Reversed="0.0"
+                   NumChannels="1" UseStaticMatrix="0.0" Group0Table="" Group1Table=""
+                   Group2Table="" Group3Table="" Group4Table="" Group5Table="" Group6Table=""
+                   Group7Table="" SampleMapID="ChokeGroup2">
+          <ChildProcessors>
+            <Processor Type="MidiProcessorChain" ID="Midi Processor" Bypassed="0">
+              <ChildProcessors>
+                <Processor Type="ScriptProcessor" ID="Script Processor14" Bypassed="0">
+                  <ChildProcessors/>
+                  <Content/>
+                  <UIData>
+                    <ContentProperties DeviceType="Desktop"/>
+                  </UIData>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="GainModulation" Bypassed="0" Intensity="1.0">
+              <ChildProcessors>
+                <Processor Type="SimpleEnvelope" ID="DefaultEnvelope16" Bypassed="0" Monophonic="0.0"
+                           Retrigger="1.0" Intensity="1.0" Attack="5.0" Release="20.0" LinearMode="1.0">
+                  <ChildProcessors>
+                    <Processor Type="ModulatorChain" ID="Attack Time Modulation" Bypassed="0"
+                               Intensity="1.0">
+                      <ChildProcessors/>
+                    </Processor>
+                  </ChildProcessors>
+                </Processor>
+                <Processor Type="Velocity" ID="Velocity Modulator16" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" Inverted="0.0" DecibelMode="0.0" VelocityTableData="24......PhHh3C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Random" ID="Random Modulator29" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" RandomTableData="24......PDQj8C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="KeyNumber" ID="Notenumber Modulator15" Bypassed="0" Intensity="0.1000000014901161"
+                           MidiTableData="24..........9C...vO...f+.........vO">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="PitchModulation" Bypassed="0" Intensity="0.0">
+              <ChildProcessors>
+                <Processor Type="Random" ID="Random Modulator30" Bypassed="0" Intensity="0.004166666883975267"
+                           Bipolar="1" UseTable="1.0" RandomTableData="">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Constant" ID="ChokePitch2" Bypassed="0" Intensity="0.01666666753590107"
+                           Bipolar="1">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="EffectChain" ID="FX" Bypassed="0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Sample Start" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Group Fade" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+          </ChildProcessors>
+          <RoutingMatrix NumSourceChannels="2" Channel0="0" Send0="-1" Channel1="1" Send1="-1"/>
+          <channels>
+            <channelData enabled="1" level="0.0" suffix=""/>
+          </channels>
+        </Processor>
+        <Processor Type="StreamingSampler" ID="Choke Group 3" Bypassed="0" Gain="0.5069906711578369"
+                   Balance="0.0" VoiceLimit="256.0" KillFadeTime="20.0" IconColour="0"
+                   PreloadSize="8192.0" BufferSize="4096.0" VoiceAmount="256.0"
+                   SamplerRepeatMode="3.0" RRGroupAmount="1.0" PitchTracking="1.0"
+                   OneShot="0.0" CrossfadeGroups="0.0" Purged="0.0" Reversed="0.0"
+                   NumChannels="1" UseStaticMatrix="0.0" Group0Table="" Group1Table=""
+                   Group2Table="" Group3Table="" Group4Table="" Group5Table="" Group6Table=""
+                   Group7Table="" SampleMapID="ChokeGroup3">
+          <ChildProcessors>
+            <Processor Type="MidiProcessorChain" ID="Midi Processor" Bypassed="0">
+              <ChildProcessors>
+                <Processor Type="ScriptProcessor" ID="Script Processor15" Bypassed="0">
+                  <ChildProcessors/>
+                  <Content/>
+                  <UIData>
+                    <ContentProperties DeviceType="Desktop"/>
+                  </UIData>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="GainModulation" Bypassed="0" Intensity="1.0">
+              <ChildProcessors>
+                <Processor Type="SimpleEnvelope" ID="DefaultEnvelope17" Bypassed="0" Monophonic="0.0"
+                           Retrigger="1.0" Intensity="1.0" Attack="5.0" Release="20.0" LinearMode="1.0">
+                  <ChildProcessors>
+                    <Processor Type="ModulatorChain" ID="Attack Time Modulation" Bypassed="0"
+                               Intensity="1.0">
+                      <ChildProcessors/>
+                    </Processor>
+                  </ChildProcessors>
+                </Processor>
+                <Processor Type="Velocity" ID="Velocity Modulator17" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" Inverted="0.0" DecibelMode="0.0" VelocityTableData="24......PhHh3C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Random" ID="Random Modulator31" Bypassed="0" Intensity="1.0"
+                           UseTable="1.0" RandomTableData="24......PDQj8C...vO...f+....9C...vO">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="KeyNumber" ID="Notenumber Modulator16" Bypassed="0" Intensity="0.1000000014901161"
+                           MidiTableData="24..........9C...vO...f+.........vO">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="PitchModulation" Bypassed="0" Intensity="0.0">
+              <ChildProcessors>
+                <Processor Type="Random" ID="Random Modulator32" Bypassed="0" Intensity="0.004166666883975267"
+                           Bipolar="1" UseTable="1.0" RandomTableData="">
+                  <ChildProcessors/>
+                </Processor>
+                <Processor Type="Constant" ID="ChokePitch3" Bypassed="0" Intensity="0.01666666753590107"
+                           Bipolar="1">
+                  <ChildProcessors/>
+                </Processor>
+              </ChildProcessors>
+            </Processor>
+            <Processor Type="EffectChain" ID="FX" Bypassed="0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Sample Start" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+            <Processor Type="ModulatorChain" ID="Group Fade" Bypassed="0" Intensity="1.0">
+              <ChildProcessors/>
+            </Processor>
+          </ChildProcessors>
+          <RoutingMatrix NumSourceChannels="2" Channel0="0" Send0="-1" Channel1="1" Send1="-1"/>
+          <channels>
+            <channelData enabled="1" level="0.0" suffix=""/>
+          </channels>
+        </Processor>
+      </ChildProcessors>
+      <RoutingMatrix NumSourceChannels="2" Channel0="0" Send0="-1" Channel1="1" Send1="-1"/>
+    </Processor>
+  </ChildProcessors>
+  <RoutingMatrix NumSourceChannels="2" Channel0="0" Send0="-1" Channel1="1" Send1="-1"/>
+  <macro_controls>
+    <macro name="Macro 1" value="0.0" midi_cc="-1"/>
+    <macro name="Macro 2" value="0.0" midi_cc="-1"/>
+    <macro name="Macro 3" value="0.0" midi_cc="-1"/>
+    <macro name="Macro 4" value="0.0" midi_cc="-1"/>
+    <macro name="Macro 5" value="0.0" midi_cc="-1"/>
+    <macro name="Macro 6" value="0.0" midi_cc="-1"/>
+    <macro name="Macro 7" value="0.0" midi_cc="-1"/>
+    <macro name="Macro 8" value="0.0" midi_cc="-1"/>
+  </macro_controls>
+  <MidiAutomation/>
+  <MPEData Enabled="0"/>
+</Processor>

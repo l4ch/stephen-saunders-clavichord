@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<samplemap ID="SUSTAINSORTED" RRGroupAmount="1.0" MicPositions=";" CrossfadeGamma="1.0"
+           SaveMode="2">
+  <sample Root="93" LoKey="93" HiKey="93" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord A5 Sustain 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="9.032771110534668"
+          SampleEnd="64588" MonolithOffset="0" MonolithLength="65536" SampleRate="48000.0"/>
+  <sample Root="57" LoKey="57" HiKey="57" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord A2 Sustain 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="7.263649940490723"
+          SampleEnd="268231" MonolithOffset="65536" MonolithLength="270336"
+          SampleRate="48000.0"/>
+  <sample Root="63" LoKey="63" HiKey="63" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord D#3 Sustain 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="7.369106769561768"
+          SampleEnd="260281" MonolithOffset="335872" MonolithLength="262144"
+          SampleRate="48000.0"/>
+  <sample Root="59" LoKey="59" HiKey="59" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord B2 Sustain 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="6.468159675598145"
+          SampleEnd="322024" MonolithOffset="598016" MonolithLength="323584"
+          SampleRate="48000.0"/>
+  <sample Root="69" LoKey="69" HiKey="69" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord A3 Sustain 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="4.434658050537109"
+          SampleEnd="289207" MonolithOffset="921600" MonolithLength="290816"
+          SampleRate="48000.0"/>
+  <sample Root="81" LoKey="81" HiKey="81" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord A4 Sustain 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="9.511314392089844"
+          SampleEnd="319339" MonolithOffset="1212416" MonolithLength="319488"
+          SampleRate="48000.0"/>
+  <sample Root="54" LoKey="54" HiKey="54" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord F#2 Sustain 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="11.02134227752686"
+          SampleEnd="165419" MonolithOffset="1531904" MonolithLength="167936"
+          SampleRate="48000.0"/>
+  <sample Root="50" LoKey="50" HiKey="50" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord D2 Sustain 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="7.448410034179688"
+          SampleEnd="513667" MonolithOffset="1699840" MonolithLength="516096"
+          SampleRate="48000.0"/>
+  <sample Root="86" LoKey="86" HiKey="86" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord D5 Sustain 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="11.32314968109131"
+          SampleEnd="216000" MonolithOffset="2215936" MonolithLength="217088"
+          SampleRate="48000.0"/>
+  <sample Root="74" LoKey="74" HiKey="74" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord D4 Sustain 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="10.99146366119385"
+          SampleEnd="214350" MonolithOffset="2433024" MonolithLength="217088"
+          SampleRate="48000.0"/>
+  <sample Root="62" LoKey="62" HiKey="62" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord D3 Sustain 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="8.83530330657959"
+          SampleEnd="241158" MonolithOffset="2650112" MonolithLength="241664"
+          SampleRate="48000.0"/>
+  <sample Root="55" LoKey="55" HiKey="55" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord G2 Sustain 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="9.706677436828613"
+          SampleEnd="141982" MonolithOffset="2891776" MonolithLength="143360"
+          SampleRate="48000.0"/>
+  <sample Root="61" LoKey="61" HiKey="61" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord C#3 Sustain 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="5.644914150238037"
+          SampleEnd="260906" MonolithOffset="3035136" MonolithLength="262144"
+          SampleRate="48000.0"/>
+  <sample Root="56" LoKey="56" HiKey="56" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord G#2 Sustain 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="9.757633209228516"
+          SampleEnd="175557" MonolithOffset="3297280" MonolithLength="176128"
+          SampleRate="48000.0"/>
+  <sample Root="64" LoKey="64" HiKey="64" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord E3 Sustain 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="9.430393218994141"
+          SampleEnd="211883" MonolithOffset="3473408" MonolithLength="212992"
+          SampleRate="48000.0"/>
+  <sample Root="53" LoKey="53" HiKey="53" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord F2 Sustain 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="9.815289497375488"
+          SampleEnd="267599" MonolithOffset="3686400" MonolithLength="270336"
+          SampleRate="48000.0"/>
+  <sample Root="52" LoKey="52" HiKey="52" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord E2 Sustain 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="7.406171798706055"
+          SampleEnd="279836" MonolithOffset="3956736" MonolithLength="282624"
+          SampleRate="48000.0"/>
+  <sample Root="48" LoKey="48" HiKey="48" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord C2 Sustain 10.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="6.361526489257812"
+          SampleEnd="450925" MonolithOffset="4239360" MonolithLength="454656"
+          SampleRate="48000.0"/>
+  <sample Root="49" LoKey="49" HiKey="49" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord C#2 Sustain 6.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="10.14349365234375"
+          SampleEnd="320325" MonolithOffset="4694016" MonolithLength="323584"
+          SampleRate="48000.0"/>
+  <sample Root="51" LoKey="51" HiKey="51" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord D#2 Sustain 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="11.41634941101074"
+          SampleEnd="197553" MonolithOffset="5017600" MonolithLength="200704"
+          SampleRate="48000.0"/>
+  <sample Root="58" LoKey="58" HiKey="58" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord A#2 Sustain 3.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="7.168739318847656"
+          LoopXFade="0" LoopStart="2106" SampleStart="2106" SampleEnd="360000"
+          MonolithOffset="5218304" MonolithLength="360448" SampleRate="48000.0"/>
+  <sample Root="60" LoKey="60" HiKey="60" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord C3 Sustain 3.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="4.775618553161621"
+          LoopXFade="0" LoopStart="4536" SampleStart="4536" SampleEnd="366720"
+          MonolithOffset="5578752" MonolithLength="368640" SampleRate="48000.0"/>
+  <sample Root="101" LoKey="101" HiKey="101" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord F6 Sustain 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="27.85913276672363"
+          LoopXFade="0" LoopStart="922" SampleStart="922" SampleEnd="157440"
+          MonolithOffset="5947392" MonolithLength="159744" SampleRate="48000.0"/>
+  <sample Root="58" LoKey="58" HiKey="58" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Low Velocity\Stephen Saunders Clavichord A#2 Sustain 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="29.99402236938477"
+          LoopXFade="0" LoopStart="5750" SampleStart="5750" SampleEnd="268027"
+          MonolithOffset="6107136" MonolithLength="270336" SampleRate="48000.0"/>
+  <sample Root="60" LoKey="60" HiKey="60" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Low Velocity\Stephen Saunders Clavichord C3 Sustain 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="51.4730110168457"
+          LoopXFade="0" LoopStart="2488" SampleStart="2488" SampleEnd="318972"
+          MonolithOffset="6377472" MonolithLength="319488" SampleRate="48000.0"/>
+  <sample Root="54" LoKey="54" HiKey="54" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Low Velocity\Stephen Saunders Clavichord F#2 Sustain 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="38.32742309570312"
+          LoopXFade="0" LoopStart="4511" SampleStart="4511" SampleEnd="266880"
+          MonolithOffset="6696960" MonolithLength="270336" SampleRate="48000.0"/>
+  <sample Root="50" LoKey="50" HiKey="50" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Low Velocity\Stephen Saunders Clavichord D2 Sustain 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="33.22997283935547"
+          LoopXFade="0" LoopStart="4051" SampleStart="4051" SampleEnd="415403"
+          MonolithOffset="6967296" MonolithLength="417792" SampleRate="48000.0"/>
+  <sample Root="86" LoKey="86" HiKey="86" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Low Velocity\Stephen Saunders Clavichord D5 Sustain 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="76.58101654052734"
+          LoopXFade="0" LoopStart="1212" SampleStart="1212" SampleEnd="186510"
+          MonolithOffset="7385088" MonolithLength="188416" SampleRate="48000.0"/>
+  <sample Root="74" LoKey="74" HiKey="74" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Low Velocity\Stephen Saunders Clavichord D4 Sustain 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="27.79184722900391"
+          LoopXFade="0" LoopStart="1739" SampleStart="1739" SampleEnd="205833"
+          MonolithOffset="7573504" MonolithLength="208896" SampleRate="48000.0"/>
+  <sample Root="62" LoKey="62" HiKey="62" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Low Velocity\Stephen Saunders Clavichord D3 Sustain 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="27.48101806640625"
+          LoopXFade="0" LoopStart="3196" SampleStart="3196" SampleEnd="307267"
+          MonolithOffset="7782400" MonolithLength="311296" SampleRate="48000.0"/>
+  <sample Root="55" LoKey="55" HiKey="55" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Low Velocity\Stephen Saunders Clavichord G2 Sustain 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="49.39879989624023"
+          LoopXFade="0" LoopStart="5082" SampleStart="5082" SampleEnd="236865"
+          MonolithOffset="8093696" MonolithLength="237568" SampleRate="48000.0"/>
+  <sample Root="61" LoKey="61" HiKey="61" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Low Velocity\Stephen Saunders Clavichord C#3 Sustain 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="33.02107620239258"
+          LoopXFade="0" LoopStart="1760" SampleStart="1760" SampleEnd="451254"
+          MonolithOffset="8331264" MonolithLength="454656" SampleRate="48000.0"/>
+  <sample Root="56" LoKey="56" HiKey="56" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Low Velocity\Stephen Saunders Clavichord G#2 Sustain 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="51.32122421264648"
+          LoopXFade="0" LoopStart="3947" SampleStart="3589" SampleEnd="276000"
+          MonolithOffset="8785920" MonolithLength="278528" SampleRate="48000.0"/>
+  <sample Root="64" LoKey="64" HiKey="64" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Low Velocity\Stephen Saunders Clavichord E3 Sustain 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="31.80780220031738"
+          LoopXFade="0" LoopStart="4716" SampleStart="4716" SampleEnd="362693"
+          MonolithOffset="9064448" MonolithLength="364544" SampleRate="48000.0"/>
+  <sample Root="53" LoKey="53" HiKey="53" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Low Velocity\Stephen Saunders Clavichord F2 Sustain 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="79.81929016113281"
+          LoopXFade="0" LoopStart="8010" SampleStart="8010" SampleEnd="150250"
+          MonolithOffset="9428992" MonolithLength="151552" SampleRate="48000.0"/>
+  <sample Root="52" LoKey="52" HiKey="52" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Low Velocity\Stephen Saunders Clavichord E2 Sustain 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="60.75311660766602"
+          LoopXFade="0" LoopStart="5898" SampleStart="5898" SampleEnd="324000"
+          MonolithOffset="9580544" MonolithLength="327680" SampleRate="48000.0"/>
+  <sample Root="93" LoKey="93" HiKey="93" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Low Velocity\Stephen Saunders Clavichord A5 Sustain 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="90.99555969238281"
+          LoopXFade="0" LoopStart="1282" SampleStart="1282" SampleEnd="179380"
+          MonolithOffset="9908224" MonolithLength="180224" SampleRate="48000.0"/>
+  <sample Root="57" LoKey="57" HiKey="57" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Low Velocity\Stephen Saunders Clavichord A2 Sustain 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="28.60243606567383"
+          LoopXFade="0" LoopStart="5209" SampleStart="5209" SampleEnd="364198"
+          MonolithOffset="10088448" MonolithLength="364544" SampleRate="48000.0"/>
+  <sample Root="63" LoKey="63" HiKey="63" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Low Velocity\Stephen Saunders Clavichord D#3 Sustain 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="54.10573959350586"
+          LoopXFade="0" LoopStart="3644" SampleStart="3644" SampleEnd="311432"
+          MonolithOffset="10452992" MonolithLength="315392" SampleRate="48000.0"/>
+  <sample Root="59" LoKey="59" HiKey="59" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Low Velocity\Stephen Saunders Clavichord B2 Sustain 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="62.90999984741211"
+          LoopXFade="0" LoopStart="5144" SampleStart="5144" SampleEnd="282561"
+          MonolithOffset="10768384" MonolithLength="282624" SampleRate="48000.0"/>
+  <sample Root="69" LoKey="69" HiKey="69" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Low Velocity\Stephen Saunders Clavichord A3 Sustain 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="23.04575347900391"
+          LoopXFade="0" LoopStart="940" SampleStart="940" SampleEnd="289250"
+          MonolithOffset="11051008" MonolithLength="290816" SampleRate="48000.0"/>
+  <sample Root="81" LoKey="81" HiKey="81" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Low Velocity\Stephen Saunders Clavichord A4 Sustain 2.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="44.70443344116211"
+          LoopXFade="0" LoopStart="7356" SampleStart="7356" SampleEnd="342846"
+          MonolithOffset="11341824" MonolithLength="344064" SampleRate="48000.0"/>
+  <sample Root="49" LoKey="49" HiKey="49" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Low Velocity\Stephen Saunders Clavichord C#2 Sustain 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="164.0065765380859"
+          LoopEnd="222272" SampleEnd="222272" MonolithOffset="11685888"
+          MonolithLength="225280" SampleRate="48000.0"/>
+  <sample Root="51" LoKey="51" HiKey="51" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Low Velocity\Stephen Saunders Clavichord D#2 Sustain 3.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="36.81716918945312"
+          LoopXFade="0" LoopStart="5282" SampleStart="5282" SampleEnd="386913"
+          MonolithOffset="11911168" MonolithLength="389120" SampleRate="48000.0"/>
+  <sample Root="98" LoKey="98" HiKey="98" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Mid Velocity\Stephen Saunders Clavichord D6 Sustain 5.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="16.04464912414551"
+          LoopXFade="0" LoopStart="581" SampleStart="581" SampleEnd="223774"
+          MonolithOffset="12300288" MonolithLength="225280" SampleRate="48000.0"/>
+  <sample Root="101" LoKey="101" HiKey="101" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Low Velocity\Stephen Saunders Clavichord F6 Sustain 1.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="54.0015983581543"
+          LoopXFade="0" LoopStart="3113" SampleStart="3113" SampleEnd="228000"
+          MonolithOffset="12525568" MonolithLength="229376" SampleRate="48000.0"/>
+  <sample Root="48" LoKey="48" HiKey="48" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Low Velocity\Stephen Saunders Clavichord C2 Sustain 6.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="29.19655418395996"
+          LoopEnd="205677" SampleEnd="205677" MonolithOffset="12754944"
+          MonolithLength="208896" SampleRate="48000.0"/>
+  <sample Root="98" LoKey="98" HiKey="98" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord D6 Sustain 3.wav"
+          Duplicate="0" Normalized="1" NormalizedPeak="15.28397178649902"
+          LoopXFade="0" LoopStart="5490" SampleStart="5490" SampleEnd="222231"
+          MonolithOffset="12963840" MonolithLength="225280" SampleRate="48000.0"/>
+</samplemap>

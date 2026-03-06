@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ContentProperties DeviceType="Desktop">
+  <Component type="ScriptPanel" id="Panel1" x="0.0" y="0.0" width="600.0"
+             height="400.0" itemColour="822042880" itemColour2="819560021">
+    <Component type="ScriptFloatingTile" id="FloatingTile1" x="60.0" y="330.0"
+               parentComponent="Panel1" ContentType="Keyboard" bgColour="4278190080"
+               itemColour="452984831" itemColour2="4294967295" textColour="0"
+               Data="{&#10;  &quot;KeyWidth&quot;: 15.0,&#10;  &quot;DisplayOctaveNumber&quot;: true,&#10;  &quot;LowKey&quot;: 48,&#10;  &quot;HiKey&quot;: 101,&#10;  &quot;CustomGraphics&quot;: false,&#10;  &quot;DefaultAppearance&quot;: true,&#10;  &quot;BlackKeyRatio&quot;: 0.699999988079071,&#10;  &quot;ToggleMode&quot;: false,&#10;  &quot;MidiChannel&quot;: 1,&#10;  &quot;UseVectorGraphics&quot;: true,&#10;  &quot;UseFlatStyle&quot;: false,&#10;  &quot;MPEKeyboard&quot;: false,&#10;  &quot;MPEStartChannel&quot;: 2,&#10;  &quot;MPEEndChannel&quot;: 16&#10;}"
+               width="480.0" height="70.0" FontSize="1.0"/>
+    <Component type="ScriptLabel" id="ScriptLabel1" x="0.0" y="0.0" width="600.0"
+               height="100.0" parentComponent="Panel1" text="Stephen Saunders Clavichord"
+               fontSize="42.0" fontName="Sinistre Dark"/>
+    <Component type="ScriptSlider" id="MasterTune" x="50.0" y="70.0" width="290.0"
+               height="100.0" parentComponent="Panel1" text="Fine Tuning" pluginParameterName="FineTune"
+               min="-100.0" max="100.0" middlePosition="0.0" stepSize="1.0"
+               macroControl="No MacroControl"/>
+    <Component type="ScriptSlider" id="MasterVolume" x="50.0" y="190.0" width="300.0"
+               height="100.0" parentComponent="Panel1" processorId="Digital Bate Keyboard Collection"
+               parameterId="Gain" middlePosition="0.5" mode="NormalizedPercentage"
+               defaultValue="1.0" text="Master Volume" suffix="%"/>
+    <Component type="ScriptButton" id="ScriptButton1" x="389.0" y="80.0" width="120.0"
+               height="40.0" parentComponent="Panel1" text="Play MIDI Demo"
+               processorId="MIDI Player1" isMetaParameter="1" parameterId="Enabled"/>
+  </Component>
+</ContentProperties>

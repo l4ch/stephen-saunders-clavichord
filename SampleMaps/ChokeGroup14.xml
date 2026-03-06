@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<samplemap ID="ChokeGroup14" RRGroupAmount="1.0" MicPositions=";" CrossfadeGamma="1.0">
+  <sample Root="97" LoKey="97" HiKey="97" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord C#6 Sustain 1.wav"
+          Duplicate="1" Normalized="1" NormalizedPeak="12.64849472045898"
+          LoopXFade="0" LoopStart="1607" SampleStart="1607"/>
+  <sample Root="96" LoKey="96" HiKey="96" LoVel="64" HiVel="127" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\High Velocity\Stephen Saunders Clavichord C6 Sustain 1.wav"
+          Duplicate="1" Normalized="1" NormalizedPeak="7.678725242614746"/>
+  <sample Root="97" LoKey="97" HiKey="97" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Low Velocity\Stephen Saunders Clavichord C#6 Sustain 2.wav"
+          Duplicate="1" Normalized="1" NormalizedPeak="42.00983428955078"
+          LoopXFade="0" LoopStart="966" SampleStart="966"/>
+  <sample Root="96" LoKey="96" HiKey="96" LoVel="0" HiVel="63" RRGroup="1"
+          FileName="C:\Users\lachy\Documents\Stephen Saunders Clavichord Labelled Samples\Sustain Samples\Low Velocity\Stephen Saunders Clavichord C6 Sustain 2.wav"
+          Duplicate="1" Normalized="1" NormalizedPeak="62.86898040771484"
+          LoopXFade="0" LoopStart="4299" SampleStart="4299"/>
+</samplemap>
